@@ -9,6 +9,11 @@ that scores each one against ground truth, not vibes.
 **No real student, employee, or financial records are used anywhere in this project.** See
 [Data disclosure](#data-disclosure) below for exactly what's real and what's simulated.
 
+**New to this repo, or new to Python/statistics?** Read **[ARCHITECTURE.md](ARCHITECTURE.md)**
+first — a beginner-friendly, section-by-section walkthrough of every file, what each agent does,
+where the data comes from, and a glossary of every statistical term used (logistic regression,
+odds ratio, AUC, p-value, etc.).
+
 ## Why this exists
 
 The posting asks candidates to "specifically address how they meet the required
