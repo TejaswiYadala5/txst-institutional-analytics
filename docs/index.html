@@ -1,0 +1,620 @@
+<title>First-Year Retention Analysis — Texas State Institutional Analytics</title>
+<style>
+  :root {
+    --paper: #f8f6f3;
+    --ink: #201a1a;
+    --ink-secondary: #5c5250;
+    --ink-muted: #8c8180;
+    --maroon: #6b1f2a;
+    --maroon-soft: #f4e7e5;
+    --gold: #a9812f;
+    --card: #ffffff;
+    --border: rgba(32,26,26,0.12);
+    --border-soft: rgba(32,26,26,0.07);
+    --good: #0ca30c;
+    --critical: #d03b3b;
+    --shadow: 0 1px 2px rgba(32,26,26,0.04), 0 8px 24px -12px rgba(32,26,26,0.12);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      --paper: #16120f;
+      --ink: #f3ede9;
+      --ink-secondary: #cabdb8;
+      --ink-muted: #93867f;
+      --maroon: #d9838c;
+      --maroon-soft: rgba(217,131,140,0.14);
+      --gold: #d1a94a;
+      --card: #211b17;
+      --border: rgba(255,255,255,0.13);
+      --border-soft: rgba(255,255,255,0.08);
+      --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #16120f;
+    --ink: #f3ede9;
+    --ink-secondary: #cabdb8;
+    --ink-muted: #93867f;
+    --maroon: #d9838c;
+    --maroon-soft: rgba(217,131,140,0.14);
+    --gold: #d1a94a;
+    --card: #211b17;
+    --border: rgba(255,255,255,0.13);
+    --border-soft: rgba(255,255,255,0.08);
+    --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px -12px rgba(0,0,0,0.5);
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--maroon); }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 2px solid var(--maroon);
+    outline-offset: 2px;
+  }
+  h1, h2, h3 {
+    font-family: ui-serif, Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-weight: 600;
+    text-wrap: balance;
+    color: var(--ink);
+    margin: 0;
+  }
+  .tabular { font-variant-numeric: tabular-nums; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+
+  .wrap { max-width: 74rem; margin: 0 auto; padding: 0 1.5rem; }
+  .prose { max-width: 42rem; }
+
+  /* ---------- Cover ---------- */
+  .cover {
+    border-bottom: 1px solid var(--border);
+    padding: 3.5rem 0 3rem;
+  }
+  .eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--maroon);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 1.4rem;
+    height: 2px;
+    background: var(--gold);
+    display: inline-block;
+  }
+  .cover h1 {
+    font-size: clamp(2rem, 4.4vw, 3rem);
+    line-height: 1.08;
+    margin-top: 0.9rem;
+    max-width: 34rem;
+  }
+  .cover .dek {
+    margin-top: 1rem;
+    max-width: 40rem;
+    color: var(--ink-secondary);
+    font-size: 1.08rem;
+  }
+  .meta-row {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem 2.4rem;
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+  }
+  .meta-row strong { color: var(--ink-secondary); font-weight: 600; }
+  .cover-links {
+    margin-top: 1.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    padding: 0.55rem 1rem;
+    border-radius: 3px;
+    text-decoration: none;
+    border: 1px solid var(--border);
+  }
+  .btn-primary { background: var(--maroon); color: #fff; border-color: var(--maroon); }
+  .btn-ghost { color: var(--ink); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 3rem 0; border-bottom: 1px solid var(--border-soft); }
+  section:last-of-type { border-bottom: none; }
+  .section-head { max-width: 42rem; margin-bottom: 1.75rem; }
+  .section-head h2 { font-size: 1.55rem; }
+  .section-head .eyebrow { margin-bottom: 0.5rem; }
+  .section-head p { color: var(--ink-secondary); margin-top: 0.6rem; }
+
+  /* ---------- Disclosure callout ---------- */
+  .callout {
+    background: var(--maroon-soft);
+    border: 1px solid var(--border-soft);
+    border-left: 3px solid var(--maroon);
+    border-radius: 4px;
+    padding: 1.1rem 1.3rem;
+    font-size: 0.92rem;
+    color: var(--ink-secondary);
+  }
+  .callout strong { color: var(--ink); }
+
+  /* ---------- Stat tiles ---------- */
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .stat-tile {
+    background: var(--card);
+    padding: 1.25rem 1.4rem;
+  }
+  .stat-tile .value {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: var(--maroon);
+    line-height: 1;
+  }
+  .stat-tile .label {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+
+  /* ---------- Pipeline diagram ---------- */
+  .pipeline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  .pipe-step {
+    flex: 1 1 9rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 1rem 1.1rem;
+    box-shadow: var(--shadow);
+  }
+  .pipe-step .n {
+    font-family: ui-monospace, monospace;
+    font-size: 0.72rem;
+    color: var(--maroon);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .pipe-step h3 { font-size: 1rem; margin-top: 0.35rem; font-family: system-ui, sans-serif; font-weight: 700; }
+  .pipe-step p { font-size: 0.82rem; color: var(--ink-secondary); margin: 0.4rem 0 0; }
+  .pipe-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ink-muted);
+    font-size: 1.2rem;
+    flex: 0 0 auto;
+    padding: 0 0.1rem;
+  }
+  @media (max-width: 720px) {
+    .pipeline { flex-direction: column; }
+    .pipe-arrow { transform: rotate(90deg); padding: 0.2rem 0; }
+  }
+
+  /* ---------- Tables ---------- */
+  .table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.87rem; background: var(--card); }
+  th, td { text-align: left; padding: 0.65rem 0.9rem; border-bottom: 1px solid var(--border-soft); vertical-align: top; }
+  thead th {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    font-weight: 600;
+    background: var(--paper);
+    white-space: nowrap;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-family: ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 99px;
+  }
+  .pill-pass { background: rgba(12,163,12,0.12); color: var(--good); }
+  .pill-fixed { background: rgba(169,129,47,0.14); color: var(--gold); }
+  .pill-quarantine { background: rgba(208,59,59,0.12); color: var(--critical); }
+
+  /* ---------- Chart grid ---------- */
+  .chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(21rem, 1fr));
+    gap: 1.25rem;
+  }
+  figure {
+    margin: 0;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption {
+    padding: 0.7rem 1rem 0.9rem;
+    font-size: 0.82rem;
+    color: #5c5250;
+    background: #fff;
+    border-top: 1px solid rgba(32,26,26,0.08);
+  }
+
+  /* ---------- Briefing card ---------- */
+  .briefing {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    padding: 2rem 2.2rem;
+  }
+  .briefing h4 {
+    font-family: ui-serif, Georgia, serif;
+    font-size: 1.05rem;
+    margin: 1.4rem 0 0.5rem;
+    color: var(--maroon);
+  }
+  .briefing h4:first-child { margin-top: 0; }
+  .briefing p, .briefing li { color: var(--ink-secondary); font-size: 0.94rem; }
+  .briefing ul { padding-left: 1.2rem; margin: 0.4rem 0; }
+  .briefing .brief-meta { font-size: 0.8rem; color: var(--ink-muted); border-bottom: 1px solid var(--border-soft); padding-bottom: 1rem; margin-bottom: 0.5rem;}
+
+  /* ---------- Eval suite tiles ---------- */
+  .eval-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1rem; }
+  .eval-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.3rem;
+  }
+  .eval-card .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .eval-card .score { font-family: ui-monospace, monospace; font-weight: 700; color: var(--good); font-size: 1.1rem; }
+  .eval-card h3 { font-size: 0.95rem; font-family: system-ui, sans-serif; }
+  .eval-card p { font-size: 0.82rem; color: var(--ink-secondary); margin: 0.5rem 0 0; }
+  .bar-track { height: 6px; background: var(--border-soft); border-radius: 99px; margin-top: 0.8rem; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--good); border-radius: 99px; }
+
+  details > summary {
+    cursor: pointer;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--maroon);
+    margin-top: 1.25rem;
+    list-style: none;
+  }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::before { content: "▸ "; }
+  details[open] > summary::before { content: "▾ "; }
+
+  footer {
+    padding: 2.5rem 0 3.5rem;
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+  }
+  footer .foot-links { display: flex; flex-wrap: wrap; gap: 1.4rem; margin-bottom: 1rem; }
+  footer a { color: var(--ink-secondary); }
+</style>
+
+<div class="cover">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio project · Independent, not an official Texas State University publication</div>
+    <h1>First-Year Retention Analysis for Texas State University</h1>
+    <p class="dek">
+      A three-agent analytics pipeline — data validation, logistic regression modeling, and
+      executive reporting — built to demonstrate the required qualifications for the
+      <strong>Senior Data Analyst</strong> posting (Office of the Associate Provost, Academic
+      Affairs). Every claim below is reproducible from the linked source code.
+    </p>
+    <div class="meta-row">
+      <span><strong>Posting</strong> #2026635</span>
+      <span><strong>Author</strong> Tejaswi Yadala</span>
+      <span><strong>Prepared</strong> July 17, 2026</span>
+      <span><strong>Data</strong> Synthetic, calibrated to real IPEDS benchmarks</span>
+    </div>
+    <div class="cover-links">
+      <a class="btn btn-primary" href="https://github.com/TejaswiYadala5/txst-institutional-analytics">View source on GitHub →</a>
+      <a class="btn btn-ghost" href="#briefing">Read the executive briefing</a>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="stat-row">
+      <div class="stat-tile"><div class="value tabular">0.758</div><div class="label">Test-set ROC-AUC</div></div>
+      <div class="stat-tile"><div class="value tabular">28/28</div><div class="label">Eval checks passed</div></div>
+      <div class="stat-tile"><div class="value tabular">5,958</div><div class="label">Students modeled</div></div>
+      <div class="stat-tile"><div class="value tabular">9/9</div><div class="label">Predictors significant (p&lt;.05)</div></div>
+      <div class="stat-tile"><div class="value tabular">7</div><div class="label">Data-quality issue types caught</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Data disclosure</div>
+      <h2>What's real, and what's simulated</h2>
+    </div>
+    <div class="callout prose">
+      <strong>Real, published figures</strong> (IPEDS via NCES / Data USA, retrieved July 2026)
+      calibrate the simulation: total enrollment 40,674, first-year retention 80%, six-year
+      graduation rate 55.3%, and enrollment ethnicity shares matching the real institution.
+      <strong>Every student row, dollar amount, and employee record is synthetically
+      generated</strong> with a fixed random seed — no real individual's data was accessed,
+      scraped, or used anywhere in this project. Full sourcing is in the repo's
+      <a href="https://github.com/TejaswiYadala5/txst-institutional-analytics#data-disclosure">README</a>.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Architecture</div>
+      <h2>Validate → integrate → analyze → report</h2>
+      <p>Three chained agents, each a plain Python class with a <code class="mono">.run()</code> method — no framework dependency, no API key required to reproduce any result on this page.</p>
+    </div>
+    <div class="pipeline">
+      <div class="pipe-step">
+        <div class="n">01 · SOURCE</div>
+        <h3>4 raw extracts</h3>
+        <p>SIS, Registrar, Financial Aid, Outcomes — deliberately seeded with 7 categories of realistic data-quality issues.</p>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="n">02 · AGENT</div>
+        <h3>Validator</h3>
+        <p>Detects nulls, duplicate keys, out-of-range values, orphaned foreign keys. Auto-fixes, quarantines, or flags — never guesses.</p>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="n">03 · AGENT</div>
+        <h3>Analyst</h3>
+        <p>Logistic regression on the integrated file: odds ratios, 95% CIs, ROC-AUC, calibration, train/test validation.</p>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="n">04 · AGENT</div>
+        <h3>Reporting</h3>
+        <p>Drafts a one-page executive briefing: findings, recommendations, and an explicit FERPA compliance note.</p>
+      </div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-step">
+        <div class="n">05 · EVALS</div>
+        <h3>28 checks</h3>
+        <p>Scores all three agents against known ground truth — detection recall, model-metric thresholds, report structure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Required qualifications</div>
+      <h2>Mapped to working code, not bullet points</h2>
+      <p>The posting asks applicants to specifically address how they meet each requirement. Here's where each one lives in the repo.</p>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th style="width:38%">Required qualification</th><th>Where it's demonstrated</th></tr></thead>
+        <tbody>
+          <tr><td>Large, complex datasets, relational databases, data integrity issues</td><td><code class="mono">validator_agent.py</code> — 6 relational source tables, 7 categories of injected data-quality issues, all caught and handled</td></tr>
+          <tr><td>Communicate analytical findings to non-technical audiences</td><td><code class="mono">reporting_agent.py</code> → a one-page, plain-language executive briefing generated from the model output</td></tr>
+          <tr><td>SQL/Python proficiency, logistic regression &amp; predictive modeling, model validation and interpretation</td><td><code class="mono">analyst_agent.py</code> — statsmodels logistic regression with odds ratios, 95% CIs, p-values, ROC-AUC, calibration curve</td></tr>
+          <tr><td><em>Preferred:</em> enterprise reporting / BI, dashboard development</td><td><code class="mono">make_charts.py</code> + this page — six charts published as a live dashboard</td></tr>
+          <tr><td><em>Preferred:</em> presenting to senior leadership, translating statistical uncertainty into decision guidance</td><td>Executive briefing separates "what we found" from "what to do about it," and explicitly flags the model as observational, not causal</td></tr>
+          <tr><td><em>Job duty:</em> extract, transform, validate, integrate data from multiple university systems</td><td><code class="mono">inject_issues.py</code> (simulates messy extracts) → <code class="mono">validator_agent.py</code> → <code class="mono">integrate.py</code> (joins 4 tables into one analytic file)</td></tr>
+          <tr><td><em>Job duty:</em> ensure compliance with data privacy regulations, including FERPA</td><td>Every generated briefing includes an explicit FERPA/aggregate-only compliance note</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Findings</div>
+      <h2>What predicts first-year retention</h2>
+      <p>Logistic regression on 5,958 students, 25% held out for testing. All nine engineered predictors are significant at p&lt;0.05 and recover the expected direction of effect.</p>
+    </div>
+    <div class="chart-grid">
+      <figure>
+        <img src="assets/chart_odds_ratios.png" alt="Forest plot of odds ratios for nine retention predictors, with fall-term GPA and high school GPA as the strongest protective factors and first-generation status and Pell eligibility as the strongest risk factors." loading="lazy" />
+        <figcaption>Fall-term GPA (OR 3.19) and high school GPA (OR 2.70) are the strongest protective factors; first-generation status (OR 0.70) and Pell eligibility (OR 0.77) the strongest risk factors.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chart_roc_curve.png" alt="ROC curve for the retention model showing an area under the curve of 0.758 on the held-out test set, well above the chance diagonal." loading="lazy" />
+        <figcaption>Test-set ROC-AUC of 0.758 — the model reliably ranks students by retention risk beyond chance.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chart_calibration.png" alt="Calibration curve comparing mean predicted retention probability to observed retention rate, tracking close to the perfect-calibration diagonal." loading="lazy" />
+        <figcaption>Predicted probabilities track observed outcomes closely — Brier score 0.135, beating the 0.160 naive baseline.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chart_retention_by_segment.png" alt="Bar chart comparing retention rates for first-generation, Pell-eligible, and on-campus housing student segments against their complements." loading="lazy" />
+        <figcaption>Raw segment gaps before controlling for other factors — housing is the one segment where retention runs higher, not lower.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chart_finance_trend.png" alt="Line chart of simulated university-level revenue and expenditure trend from fiscal year 2020 through 2025." loading="lazy" />
+        <figcaption>Illustrative finance trend from the simulated Finance/Budget source system — demonstrates integration breadth beyond student records.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/chart_hr_headcount.png" alt="Horizontal bar chart of simulated active staffing headcount by university division." loading="lazy" />
+        <figcaption>Illustrative HR headcount by division, from the simulated employee source system.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Data quality</div>
+      <h2>Seven issues, all caught before they touched the model</h2>
+      <p>Realistic data-quality issues were deliberately injected into the raw extracts; the validator agent's job was to find every one of them without silently fabricating anything.</p>
+    </div>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Table</th><th>Issue</th><th class="num">Rows</th><th>Handling</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">sis_students</td><td>Duplicate primary key</td><td class="num">30</td><td><span class="pill pill-fixed">Auto-fixed</span></td></tr>
+          <tr><td class="mono">sis_students</td><td>Null high_school_gpa</td><td class="num">90</td><td><span class="pill pill-fixed">Imputed + flagged</span></td></tr>
+          <tr><td class="mono">registrar_enrollment</td><td>GPA out of 0–4.0 range</td><td class="num">15</td><td><span class="pill pill-quarantine">Quarantined</span></td></tr>
+          <tr><td class="mono">registrar_enrollment</td><td>Negative credit hours earned</td><td class="num">7</td><td><span class="pill pill-quarantine">Quarantined</span></td></tr>
+          <tr><td class="mono">financial_aid</td><td>Orphaned foreign key (no SIS match)</td><td class="num">12</td><td><span class="pill pill-quarantine">Quarantined</span></td></tr>
+          <tr><td class="mono">financial_aid</td><td>Negative unmet need amount</td><td class="num">6</td><td><span class="pill pill-fixed">Auto-fixed</span></td></tr>
+          <tr><td class="mono">outcomes</td><td>Missing outcome coverage</td><td class="num">20</td><td><span class="pill pill-quarantine">Flagged, excluded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="briefing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Reporting agent output</div>
+      <h2>The generated executive briefing</h2>
+      <p>Written automatically by <code class="mono">reporting_agent.py</code> from the validator and analyst agents' output — reproduced here verbatim.</p>
+    </div>
+    <div class="briefing prose" style="max-width: 46rem;">
+      <div class="brief-meta">Office of the Associate Provost, Academic Affairs — Texas State University<br/>Prepared July 17, 2026 · Synthetic demonstration cohort (n=5,958)</div>
+
+      <h4>Overview</h4>
+      <p>This briefing summarizes a first-to-second-year retention model built from integrated Student Information System, Registrar, and Financial Aid extracts. The goal is to identify which factors are most strongly associated with retention so Academic Affairs can target outreach and resource allocation.</p>
+
+      <h4>Key Findings</h4>
+      <p>The logistic regression model achieves a test-set ROC-AUC of 0.758 (base retention rate 80.1%), meaning it reliably ranks students by retention risk beyond chance. Of 9 candidate predictors, 9 are statistically significant (p&lt;0.05). The strongest protective factors are higher fall-term GPA and on-campus housing; the strongest risk factors are Pell eligibility and higher unmet financial need. Every odds ratio should be read as association, not causation — these are observational correlations, not a randomized experiment, and should inform outreach targeting rather than individual high-stakes decisions.</p>
+
+      <h4>Data Quality Notes</h4>
+      <p>Validation complete. 7 distinct data-quality issues detected across 180 affected rows spanning SIS, Registrar, and Financial Aid extracts. Auto-fixable issues (duplicate rows, negative currency values) were corrected; unit-entry errors and orphaned records were quarantined rather than guessed at, consistent with institutional data governance practice of never silently fabricating student records.</p>
+
+      <h4>Recommendations</h4>
+      <ul>
+        <li>Prioritize proactive advising outreach for first-generation and Pell-eligible first-year students, since both remain significant retention risk factors even after controlling for GPA and financial aid amount.</li>
+        <li>Expand on-campus housing access/incentives where feasible; housing is associated with meaningfully higher retention odds independent of academic preparation.</li>
+        <li>Treat unmet financial need as an actionable lever: each additional $1,000 of unmet need is associated with lower retention odds, suggesting gap-aid programs could move the needle for students just above current aid thresholds.</li>
+        <li>Because this model is observational, pilot any intervention with a holdout or phased rollout before scaling university-wide, to validate causal impact rather than assuming the association implies it.</li>
+      </ul>
+
+      <h4>Compliance Note</h4>
+      <p>All figures in this briefing are reported in aggregate. No individual student is identifiable from this document. Underlying student-level data must be handled in accordance with FERPA and Texas State's data governance and access-control standards; this synthetic demonstration dataset contains no real student records.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Eval harness</div>
+      <h2>28/28 automated checks, scored against ground truth</h2>
+      <p>Not a vibe check — each suite is scored against a known answer: the exact issues injected into the raw data, and the exact effect signs the data-generating process used.</p>
+    </div>
+    <div class="eval-grid">
+      <div class="eval-card">
+        <div class="top"><h3>Validator agent</h3><span class="score tabular">7/7</span></div>
+        <p>Every injected data-quality issue detected, with row counts matching ground truth.</p>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="eval-card">
+        <div class="top"><h3>Analyst agent</h3><span class="score tabular">12/12</span></div>
+        <p>Beats naive baseline, no overfitting, all 9 predictors recover the correct effect sign at p&lt;0.05.</p>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="eval-card">
+        <div class="top"><h3>Reporting agent</h3><span class="score tabular">9/9</span></div>
+        <p>Every required section present, FERPA cited, concrete metric cited, executive-readable length.</p>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      </div>
+    </div>
+    <details>
+      <summary>View all 28 checks</summary>
+      <div class="table-scroll" style="margin-top:0.75rem;">
+        <table>
+          <thead><tr><th>Suite</th><th>Check</th><th>Result</th><th>Detail</th></tr></thead>
+          <tbody>
+            <tr><td>validator</td><td class="mono">sis_students:duplicate_primary_key</td><td><span class="pill pill-pass">PASS</span></td><td>detected 30 rows (expected 25–35)</td></tr>
+            <tr><td>validator</td><td class="mono">sis_students:null_required_field:high_school_gpa</td><td><span class="pill pill-pass">PASS</span></td><td>detected 90 rows (expected 80–100)</td></tr>
+            <tr><td>validator</td><td class="mono">registrar_enrollment:out_of_range:term_gpa_fall1</td><td><span class="pill pill-pass">PASS</span></td><td>detected 15 rows (expected 10–20)</td></tr>
+            <tr><td>validator</td><td class="mono">registrar_enrollment:negative_value:credit_hours_earned_fall1</td><td><span class="pill pill-pass">PASS</span></td><td>detected 7 rows (expected 3–10)</td></tr>
+            <tr><td>validator</td><td class="mono">financial_aid:orphaned_foreign_key:student_id</td><td><span class="pill pill-pass">PASS</span></td><td>detected 12 rows (expected 8–16)</td></tr>
+            <tr><td>validator</td><td class="mono">financial_aid:negative_value:unmet_need_amount</td><td><span class="pill pill-pass">PASS</span></td><td>detected 6 rows (expected 3–9)</td></tr>
+            <tr><td>validator</td><td class="mono">outcomes:missing_coverage:student_id</td><td><span class="pill pill-pass">PASS</span></td><td>detected 20 rows (expected 15–25)</td></tr>
+            <tr><td>analyst</td><td class="mono">beats_naive_baseline_brier</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">model=0.1346 vs naive=0.1596</td></tr>
+            <tr><td>analyst</td><td class="mono">train_test_auc_gap_reasonable</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">train=0.742 test=0.758 gap=-0.016</td></tr>
+            <tr><td>analyst</td><td class="mono">auc_above_random</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">test AUC=0.758 (threshold 0.65)</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:high_school_gpa</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=0.992 (+), p=0.000</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:credit_hours_attempted_fall1</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=0.072 (+), p=0.000</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:term_gpa_fall1</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=1.161 (+), p=0.000</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:first_gen_flag</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=-0.362 (-), p=0.000</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:housing_on_campus</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=0.244 (+), p=0.003</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:pell_eligible</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=-0.261 (-), p=0.031</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:unmet_need_amount_k</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=-0.072 (-), p=0.007</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:advising_contacts_year1</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=0.088 (+), p=0.002</td></tr>
+            <tr><td>analyst</td><td class="mono">correct_effect_direction:employed_hours_per_week</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">coef=-0.012 (-), p=0.020</td></tr>
+            <tr><td>reporting</td><td class="mono">has_section:*</td><td><span class="pill pill-pass">PASS</span></td><td>all 5 required sections present</td></tr>
+            <tr><td>reporting</td><td class="mono">mentions_ferpa_compliance</td><td><span class="pill pill-pass">PASS</span></td><td>FERPA cited</td></tr>
+            <tr><td>reporting</td><td class="mono">cites_concrete_auc_metric</td><td><span class="pill pill-pass">PASS</span></td><td>cites 0.758</td></tr>
+            <tr><td>reporting</td><td class="mono">executive_readable_length</td><td><span class="pill pill-pass">PASS</span></td><td class="tabular">464 words (target 250–1200)</td></tr>
+            <tr><td>reporting</td><td class="mono">no_generation_errors</td><td><span class="pill pill-pass">PASS</span></td><td>clean output</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="https://github.com/TejaswiYadala5/txst-institutional-analytics">GitHub repository</a>
+      <a href="mailto:tejaswiyadala10@gmail.com">tejaswiyadala10@gmail.com</a>
+      <a href="https://linkedin.com/in/tejaswi-y-82068b205">LinkedIn</a>
+    </div>
+    <p>
+      This is an independent portfolio project built by a job applicant and is not affiliated
+      with, endorsed by, or an official publication of Texas State University. All figures
+      derive from a synthetic dataset calibrated to real published IPEDS statistics; no real
+      student, employee, or financial record was used or accessed. See the repository README
+      for full methodology, sourcing, and reproducibility instructions.
+    </p>
+  </div>
+</footer>
