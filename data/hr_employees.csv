@@ -1,0 +1,1401 @@
+employee_id,division,job_category,hire_year,separation_year,fte
+E50000,Enrollment Management,Faculty,2015,,1.0
+E50001,Academic Affairs,Staff,2018,,1.0
+E50002,Student Success,Staff,2013,,1.0
+E50003,Enrollment Management,Faculty,2005,,1.0
+E50004,Enrollment Management,Staff,2016,,1.0
+E50005,Information Technology,Faculty,2005,,1.0
+E50006,Finance & Support Services,Staff,2010,,1.0
+E50007,Academic Affairs,Faculty,2021,,1.0
+E50008,Academic Affairs,Staff,2014,,1.0
+E50009,Enrollment Management,Faculty,2016,,1.0
+E50010,Information Technology,Staff,2024,,1.0
+E50011,Student Success,Staff,2009,,1.0
+E50012,Student Success,Faculty,2021,,1.0
+E50013,Academic Affairs,Staff,2020,,1.0
+E50014,Enrollment Management,Staff,2012,,0.5
+E50015,Academic Affairs,Faculty,2010,,1.0
+E50016,Finance & Support Services,Staff,2010,,1.0
+E50017,University Advancement,Staff,2013,,1.0
+E50018,Information Technology,Staff,2017,,1.0
+E50019,University Advancement,Staff,2014,,1.0
+E50020,Academic Affairs,Faculty,2007,,1.0
+E50021,University Advancement,Staff,2024,,1.0
+E50022,Information Technology,Faculty,2012,,1.0
+E50023,University Advancement,Faculty,2022,2024,1.0
+E50024,Student Success,Faculty,2008,2021,1.0
+E50025,University Advancement,Faculty,2010,,1.0
+E50026,Information Technology,Staff,2020,,0.75
+E50027,Academic Affairs,Faculty,2010,2020,0.75
+E50028,Information Technology,Staff,2022,,1.0
+E50029,Enrollment Management,Staff,2013,,0.75
+E50030,Enrollment Management,Staff,2014,,1.0
+E50031,Student Success,Staff,2005,,1.0
+E50032,Academic Affairs,Staff,2013,,1.0
+E50033,University Advancement,Staff,2011,2015,1.0
+E50034,Enrollment Management,Faculty,2015,2022,1.0
+E50035,Finance & Support Services,Staff,2024,2025,1.0
+E50036,Student Success,Faculty,2005,,1.0
+E50037,Finance & Support Services,Staff,2021,,1.0
+E50038,University Advancement,Staff,2012,,1.0
+E50039,Enrollment Management,Staff,2015,,0.75
+E50040,Student Success,Faculty,2014,,1.0
+E50041,University Advancement,Staff,2014,,1.0
+E50042,Finance & Support Services,Staff,2021,,1.0
+E50043,University Advancement,Staff,2023,,1.0
+E50044,Academic Affairs,Faculty,2024,,1.0
+E50045,Finance & Support Services,Faculty,2016,,1.0
+E50046,Finance & Support Services,Staff,2019,,1.0
+E50047,Student Success,Staff,2023,,0.75
+E50048,University Advancement,Faculty,2023,,0.5
+E50049,Student Success,Faculty,2024,,1.0
+E50050,Student Success,Faculty,2005,,1.0
+E50051,Student Success,Faculty,2005,,1.0
+E50052,Finance & Support Services,Faculty,2016,,1.0
+E50053,University Advancement,Staff,2007,,0.75
+E50054,Information Technology,Faculty,2022,,1.0
+E50055,Student Success,Staff,2020,,1.0
+E50056,Enrollment Management,Faculty,2007,2008,1.0
+E50057,University Advancement,Staff,2007,,1.0
+E50058,Information Technology,Staff,2007,,1.0
+E50059,Student Success,Faculty,2011,,1.0
+E50060,Student Success,Staff,2021,2024,0.75
+E50061,Finance & Support Services,Staff,2011,2015,1.0
+E50062,Enrollment Management,Faculty,2019,2025,1.0
+E50063,Finance & Support Services,Staff,2016,,0.75
+E50064,Academic Affairs,Staff,2017,,1.0
+E50065,Finance & Support Services,Staff,2006,,1.0
+E50066,University Advancement,Staff,2018,,1.0
+E50067,Finance & Support Services,Faculty,2014,,1.0
+E50068,Academic Affairs,Faculty,2007,2025,1.0
+E50069,University Advancement,Faculty,2016,,1.0
+E50070,Academic Affairs,Staff,2017,,1.0
+E50071,Finance & Support Services,Staff,2007,,1.0
+E50072,Student Success,Staff,2015,,1.0
+E50073,Finance & Support Services,Staff,2011,2014,1.0
+E50074,Academic Affairs,Staff,2020,,0.5
+E50075,Enrollment Management,Faculty,2015,2022,1.0
+E50076,Enrollment Management,Staff,2005,,1.0
+E50077,University Advancement,Staff,2011,,1.0
+E50078,Enrollment Management,Faculty,2016,,1.0
+E50079,Enrollment Management,Faculty,2013,,1.0
+E50080,Enrollment Management,Staff,2010,2023,1.0
+E50081,University Advancement,Faculty,2013,,1.0
+E50082,Information Technology,Staff,2011,,1.0
+E50083,Finance & Support Services,Faculty,2006,,1.0
+E50084,Academic Affairs,Staff,2018,,0.75
+E50085,Enrollment Management,Faculty,2016,,1.0
+E50086,Academic Affairs,Faculty,2015,2025,1.0
+E50087,Enrollment Management,Staff,2006,,1.0
+E50088,University Advancement,Staff,2018,,0.5
+E50089,Academic Affairs,Staff,2016,,1.0
+E50090,Finance & Support Services,Faculty,2021,,1.0
+E50091,Student Success,Staff,2006,,0.75
+E50092,Academic Affairs,Faculty,2011,,1.0
+E50093,Enrollment Management,Faculty,2015,,1.0
+E50094,Academic Affairs,Staff,2007,,1.0
+E50095,Finance & Support Services,Faculty,2022,,1.0
+E50096,Academic Affairs,Staff,2009,,0.75
+E50097,Academic Affairs,Staff,2010,,1.0
+E50098,Enrollment Management,Staff,2012,2015,1.0
+E50099,Information Technology,Faculty,2006,2024,1.0
+E50100,University Advancement,Faculty,2008,2017,1.0
+E50101,Student Success,Faculty,2011,,1.0
+E50102,Enrollment Management,Staff,2009,,1.0
+E50103,Academic Affairs,Staff,2013,,1.0
+E50104,Student Success,Staff,2017,,0.75
+E50105,Finance & Support Services,Faculty,2017,,1.0
+E50106,Academic Affairs,Staff,2022,2025,1.0
+E50107,Academic Affairs,Staff,2008,,1.0
+E50108,Student Success,Staff,2017,,1.0
+E50109,Information Technology,Staff,2005,,1.0
+E50110,Academic Affairs,Staff,2005,2014,1.0
+E50111,Student Success,Staff,2021,,1.0
+E50112,Academic Affairs,Staff,2012,2021,0.75
+E50113,Information Technology,Faculty,2014,,1.0
+E50114,Student Success,Staff,2022,,1.0
+E50115,University Advancement,Faculty,2016,,0.75
+E50116,Finance & Support Services,Faculty,2018,,1.0
+E50117,Enrollment Management,Staff,2021,,1.0
+E50118,University Advancement,Faculty,2018,,1.0
+E50119,Academic Affairs,Faculty,2020,,1.0
+E50120,University Advancement,Staff,2007,,1.0
+E50121,Academic Affairs,Faculty,2022,2023,1.0
+E50122,University Advancement,Faculty,2013,2025,0.5
+E50123,Student Success,Staff,2011,,0.75
+E50124,Information Technology,Faculty,2008,,1.0
+E50125,Finance & Support Services,Faculty,2008,,0.5
+E50126,Enrollment Management,Staff,2008,,1.0
+E50127,Information Technology,Staff,2005,,1.0
+E50128,Student Success,Staff,2010,,1.0
+E50129,Finance & Support Services,Staff,2012,,1.0
+E50130,Information Technology,Faculty,2023,,0.5
+E50131,Information Technology,Staff,2017,,1.0
+E50132,Finance & Support Services,Staff,2020,,1.0
+E50133,Student Success,Faculty,2016,,0.75
+E50134,Enrollment Management,Faculty,2021,,1.0
+E50135,Student Success,Faculty,2022,,1.0
+E50136,University Advancement,Faculty,2022,2023,1.0
+E50137,Student Success,Faculty,2021,,1.0
+E50138,Finance & Support Services,Staff,2018,,0.75
+E50139,Enrollment Management,Staff,2014,,1.0
+E50140,Student Success,Faculty,2008,,1.0
+E50141,Finance & Support Services,Staff,2007,,1.0
+E50142,Finance & Support Services,Staff,2023,,1.0
+E50143,Student Success,Faculty,2015,,0.75
+E50144,Enrollment Management,Faculty,2021,,0.5
+E50145,University Advancement,Staff,2023,2025,1.0
+E50146,Information Technology,Staff,2006,,1.0
+E50147,Academic Affairs,Staff,2022,,1.0
+E50148,Academic Affairs,Staff,2010,,1.0
+E50149,Student Success,Faculty,2018,,1.0
+E50150,Finance & Support Services,Staff,2014,,1.0
+E50151,Information Technology,Faculty,2018,,1.0
+E50152,Academic Affairs,Staff,2014,,1.0
+E50153,Academic Affairs,Faculty,2021,2024,1.0
+E50154,Student Success,Staff,2023,,1.0
+E50155,Finance & Support Services,Faculty,2018,,1.0
+E50156,Information Technology,Faculty,2013,2023,1.0
+E50157,University Advancement,Staff,2017,,1.0
+E50158,University Advancement,Faculty,2008,,1.0
+E50159,Enrollment Management,Faculty,2013,,1.0
+E50160,Academic Affairs,Faculty,2019,,1.0
+E50161,Enrollment Management,Faculty,2012,,1.0
+E50162,University Advancement,Faculty,2024,,1.0
+E50163,Information Technology,Staff,2014,,1.0
+E50164,Student Success,Staff,2022,,0.75
+E50165,University Advancement,Faculty,2022,,1.0
+E50166,Academic Affairs,Faculty,2009,,0.75
+E50167,Academic Affairs,Staff,2017,,1.0
+E50168,Student Success,Staff,2023,2024,1.0
+E50169,Student Success,Staff,2021,,1.0
+E50170,Academic Affairs,Staff,2014,,1.0
+E50171,Academic Affairs,Faculty,2015,2022,1.0
+E50172,Academic Affairs,Staff,2020,,1.0
+E50173,Academic Affairs,Faculty,2015,,1.0
+E50174,University Advancement,Staff,2015,,1.0
+E50175,Enrollment Management,Staff,2018,,1.0
+E50176,University Advancement,Staff,2024,,1.0
+E50177,Information Technology,Faculty,2018,,1.0
+E50178,Student Success,Staff,2015,,1.0
+E50179,Student Success,Faculty,2009,,1.0
+E50180,Information Technology,Faculty,2010,2011,1.0
+E50181,University Advancement,Staff,2023,,1.0
+E50182,Information Technology,Staff,2021,,1.0
+E50183,Finance & Support Services,Faculty,2009,,1.0
+E50184,Enrollment Management,Staff,2012,,1.0
+E50185,Student Success,Faculty,2018,,1.0
+E50186,University Advancement,Faculty,2017,,1.0
+E50187,University Advancement,Staff,2012,,1.0
+E50188,Information Technology,Staff,2019,,1.0
+E50189,Finance & Support Services,Staff,2010,,1.0
+E50190,Student Success,Faculty,2022,,1.0
+E50191,Finance & Support Services,Staff,2024,,1.0
+E50192,Enrollment Management,Staff,2010,,1.0
+E50193,Academic Affairs,Faculty,2018,,1.0
+E50194,Information Technology,Faculty,2016,,1.0
+E50195,University Advancement,Staff,2010,2012,1.0
+E50196,Academic Affairs,Faculty,2017,,1.0
+E50197,University Advancement,Staff,2019,2024,0.75
+E50198,Academic Affairs,Staff,2015,2021,1.0
+E50199,University Advancement,Staff,2020,,1.0
+E50200,Information Technology,Staff,2023,,1.0
+E50201,Finance & Support Services,Faculty,2012,,1.0
+E50202,Student Success,Staff,2012,,1.0
+E50203,Information Technology,Faculty,2023,,1.0
+E50204,University Advancement,Staff,2020,,1.0
+E50205,Academic Affairs,Staff,2024,,0.75
+E50206,Enrollment Management,Faculty,2020,2021,1.0
+E50207,Academic Affairs,Staff,2010,,1.0
+E50208,Finance & Support Services,Staff,2016,,1.0
+E50209,Information Technology,Staff,2019,,1.0
+E50210,Enrollment Management,Faculty,2012,,1.0
+E50211,Information Technology,Faculty,2009,,0.5
+E50212,Enrollment Management,Staff,2019,,0.75
+E50213,University Advancement,Faculty,2009,2012,1.0
+E50214,Student Success,Faculty,2024,,1.0
+E50215,Enrollment Management,Faculty,2020,,1.0
+E50216,Finance & Support Services,Staff,2021,2025,1.0
+E50217,Academic Affairs,Staff,2023,,1.0
+E50218,Academic Affairs,Faculty,2023,,0.75
+E50219,Enrollment Management,Staff,2014,,1.0
+E50220,Enrollment Management,Staff,2012,,1.0
+E50221,Student Success,Faculty,2011,,1.0
+E50222,Information Technology,Staff,2019,2024,1.0
+E50223,Finance & Support Services,Staff,2010,,1.0
+E50224,Information Technology,Faculty,2019,,1.0
+E50225,Finance & Support Services,Faculty,2014,,1.0
+E50226,University Advancement,Staff,2009,,1.0
+E50227,Academic Affairs,Staff,2017,,1.0
+E50228,University Advancement,Staff,2008,,1.0
+E50229,Finance & Support Services,Faculty,2023,,1.0
+E50230,Enrollment Management,Staff,2010,,1.0
+E50231,Information Technology,Staff,2019,,1.0
+E50232,Information Technology,Staff,2016,,1.0
+E50233,Information Technology,Staff,2022,,1.0
+E50234,Finance & Support Services,Faculty,2019,,0.75
+E50235,University Advancement,Staff,2020,2025,0.75
+E50236,Finance & Support Services,Faculty,2015,,0.75
+E50237,Enrollment Management,Faculty,2013,,1.0
+E50238,Academic Affairs,Staff,2006,,1.0
+E50239,Information Technology,Staff,2024,,1.0
+E50240,Student Success,Faculty,2016,,1.0
+E50241,Enrollment Management,Staff,2017,,1.0
+E50242,Information Technology,Staff,2023,,1.0
+E50243,Information Technology,Staff,2014,,1.0
+E50244,Academic Affairs,Staff,2005,,1.0
+E50245,Information Technology,Staff,2018,,1.0
+E50246,Academic Affairs,Staff,2008,2020,1.0
+E50247,Information Technology,Faculty,2020,,1.0
+E50248,Student Success,Staff,2018,,1.0
+E50249,Enrollment Management,Staff,2016,,0.5
+E50250,Finance & Support Services,Staff,2013,,1.0
+E50251,Student Success,Faculty,2014,,1.0
+E50252,University Advancement,Staff,2008,,1.0
+E50253,Enrollment Management,Staff,2023,,1.0
+E50254,Finance & Support Services,Staff,2010,,1.0
+E50255,Academic Affairs,Staff,2015,2019,1.0
+E50256,Enrollment Management,Faculty,2006,,1.0
+E50257,Finance & Support Services,Faculty,2015,,1.0
+E50258,Enrollment Management,Staff,2023,,1.0
+E50259,Student Success,Staff,2023,2024,1.0
+E50260,Academic Affairs,Staff,2016,,1.0
+E50261,Information Technology,Faculty,2024,,1.0
+E50262,Finance & Support Services,Faculty,2006,,1.0
+E50263,Information Technology,Faculty,2018,2021,1.0
+E50264,Academic Affairs,Staff,2020,,1.0
+E50265,Academic Affairs,Faculty,2013,,0.75
+E50266,Student Success,Faculty,2015,,1.0
+E50267,Information Technology,Staff,2007,2016,1.0
+E50268,Finance & Support Services,Faculty,2014,2016,1.0
+E50269,University Advancement,Staff,2006,,1.0
+E50270,Information Technology,Faculty,2022,,1.0
+E50271,Student Success,Staff,2011,,1.0
+E50272,Information Technology,Staff,2010,,1.0
+E50273,Information Technology,Staff,2005,2020,1.0
+E50274,Enrollment Management,Staff,2005,2024,1.0
+E50275,Enrollment Management,Faculty,2021,,1.0
+E50276,Information Technology,Faculty,2012,,0.5
+E50277,University Advancement,Staff,2009,,1.0
+E50278,Information Technology,Staff,2024,,0.5
+E50279,Enrollment Management,Faculty,2008,2021,1.0
+E50280,Student Success,Staff,2007,,0.5
+E50281,Finance & Support Services,Staff,2014,,0.5
+E50282,University Advancement,Staff,2005,,1.0
+E50283,Student Success,Staff,2017,,1.0
+E50284,Finance & Support Services,Staff,2008,,1.0
+E50285,Student Success,Staff,2005,,0.75
+E50286,Finance & Support Services,Staff,2022,,1.0
+E50287,Finance & Support Services,Faculty,2007,,1.0
+E50288,Student Success,Faculty,2014,,1.0
+E50289,University Advancement,Faculty,2024,,1.0
+E50290,Finance & Support Services,Staff,2024,,0.75
+E50291,Enrollment Management,Staff,2017,,1.0
+E50292,Enrollment Management,Staff,2022,,0.5
+E50293,University Advancement,Staff,2023,,1.0
+E50294,Information Technology,Faculty,2018,,1.0
+E50295,Academic Affairs,Staff,2009,,1.0
+E50296,University Advancement,Faculty,2011,,1.0
+E50297,University Advancement,Faculty,2021,,1.0
+E50298,Finance & Support Services,Staff,2024,,1.0
+E50299,Academic Affairs,Staff,2007,,1.0
+E50300,Student Success,Faculty,2022,,0.5
+E50301,Academic Affairs,Staff,2017,,1.0
+E50302,Student Success,Staff,2010,,1.0
+E50303,Academic Affairs,Faculty,2021,2024,1.0
+E50304,Information Technology,Staff,2006,2014,1.0
+E50305,Enrollment Management,Staff,2008,,1.0
+E50306,Academic Affairs,Staff,2019,2025,1.0
+E50307,Enrollment Management,Faculty,2006,,1.0
+E50308,Student Success,Staff,2020,,1.0
+E50309,Finance & Support Services,Staff,2017,,1.0
+E50310,Academic Affairs,Faculty,2016,,1.0
+E50311,Academic Affairs,Faculty,2014,,1.0
+E50312,Enrollment Management,Faculty,2012,,1.0
+E50313,Information Technology,Staff,2015,,1.0
+E50314,Finance & Support Services,Staff,2024,,1.0
+E50315,Enrollment Management,Faculty,2018,,0.5
+E50316,Student Success,Staff,2020,2021,0.5
+E50317,University Advancement,Staff,2021,,1.0
+E50318,University Advancement,Staff,2020,,1.0
+E50319,University Advancement,Staff,2017,,1.0
+E50320,Enrollment Management,Staff,2022,,1.0
+E50321,University Advancement,Faculty,2021,2022,1.0
+E50322,Enrollment Management,Staff,2011,,1.0
+E50323,Enrollment Management,Faculty,2024,,1.0
+E50324,Enrollment Management,Faculty,2008,,1.0
+E50325,Academic Affairs,Faculty,2024,,1.0
+E50326,Enrollment Management,Staff,2005,,1.0
+E50327,Academic Affairs,Staff,2012,,1.0
+E50328,Academic Affairs,Staff,2019,,0.75
+E50329,Information Technology,Staff,2009,,1.0
+E50330,University Advancement,Staff,2009,,1.0
+E50331,Finance & Support Services,Faculty,2022,,0.75
+E50332,Student Success,Staff,2023,2024,1.0
+E50333,University Advancement,Staff,2011,,0.75
+E50334,Information Technology,Staff,2010,,1.0
+E50335,Enrollment Management,Faculty,2021,,1.0
+E50336,Academic Affairs,Staff,2019,,1.0
+E50337,Enrollment Management,Staff,2009,,1.0
+E50338,Student Success,Staff,2008,,1.0
+E50339,Academic Affairs,Staff,2008,,1.0
+E50340,Finance & Support Services,Faculty,2006,,0.75
+E50341,University Advancement,Staff,2013,,1.0
+E50342,Student Success,Staff,2023,,1.0
+E50343,University Advancement,Faculty,2012,,0.75
+E50344,Information Technology,Staff,2009,,0.75
+E50345,Information Technology,Faculty,2006,,1.0
+E50346,Academic Affairs,Faculty,2020,,1.0
+E50347,Finance & Support Services,Faculty,2024,,1.0
+E50348,Academic Affairs,Staff,2008,,1.0
+E50349,Academic Affairs,Faculty,2011,,1.0
+E50350,Enrollment Management,Faculty,2011,,1.0
+E50351,Academic Affairs,Faculty,2007,,1.0
+E50352,Finance & Support Services,Staff,2009,,1.0
+E50353,Academic Affairs,Faculty,2009,,0.5
+E50354,Finance & Support Services,Staff,2013,2016,1.0
+E50355,Academic Affairs,Staff,2006,2013,1.0
+E50356,Academic Affairs,Staff,2021,,1.0
+E50357,Enrollment Management,Staff,2016,,1.0
+E50358,Enrollment Management,Staff,2018,,0.5
+E50359,Enrollment Management,Staff,2020,,1.0
+E50360,Finance & Support Services,Staff,2005,,1.0
+E50361,University Advancement,Faculty,2018,,1.0
+E50362,University Advancement,Faculty,2008,,0.5
+E50363,Finance & Support Services,Staff,2012,,1.0
+E50364,Academic Affairs,Faculty,2023,,1.0
+E50365,Enrollment Management,Faculty,2020,,0.5
+E50366,Academic Affairs,Faculty,2024,,0.75
+E50367,Academic Affairs,Faculty,2013,,1.0
+E50368,Enrollment Management,Faculty,2017,,1.0
+E50369,Academic Affairs,Staff,2005,,0.75
+E50370,Finance & Support Services,Staff,2012,2015,1.0
+E50371,University Advancement,Staff,2013,,1.0
+E50372,Academic Affairs,Faculty,2022,,1.0
+E50373,Enrollment Management,Staff,2007,,1.0
+E50374,Student Success,Staff,2009,,1.0
+E50375,Enrollment Management,Faculty,2007,2011,0.5
+E50376,Finance & Support Services,Staff,2013,,0.5
+E50377,University Advancement,Staff,2007,,1.0
+E50378,Student Success,Staff,2015,,1.0
+E50379,University Advancement,Staff,2010,,1.0
+E50380,Academic Affairs,Faculty,2015,,0.5
+E50381,University Advancement,Faculty,2011,,1.0
+E50382,Student Success,Faculty,2023,2025,0.75
+E50383,Academic Affairs,Staff,2016,,0.75
+E50384,Academic Affairs,Staff,2012,,0.75
+E50385,Information Technology,Staff,2023,2025,0.75
+E50386,Finance & Support Services,Staff,2012,,1.0
+E50387,Student Success,Staff,2016,,1.0
+E50388,University Advancement,Staff,2020,,1.0
+E50389,Enrollment Management,Faculty,2021,,1.0
+E50390,Finance & Support Services,Staff,2021,2022,1.0
+E50391,Enrollment Management,Faculty,2024,,1.0
+E50392,Information Technology,Staff,2007,,1.0
+E50393,Academic Affairs,Staff,2015,,0.75
+E50394,Information Technology,Faculty,2020,,1.0
+E50395,Finance & Support Services,Staff,2007,,1.0
+E50396,Information Technology,Staff,2019,,1.0
+E50397,Information Technology,Staff,2005,,1.0
+E50398,Finance & Support Services,Staff,2020,2023,1.0
+E50399,Enrollment Management,Faculty,2021,,1.0
+E50400,University Advancement,Staff,2019,,1.0
+E50401,Enrollment Management,Faculty,2017,,1.0
+E50402,Finance & Support Services,Staff,2011,,1.0
+E50403,Information Technology,Staff,2014,,1.0
+E50404,Student Success,Faculty,2018,,0.5
+E50405,Student Success,Faculty,2019,,1.0
+E50406,Enrollment Management,Staff,2007,,1.0
+E50407,Information Technology,Faculty,2005,2010,1.0
+E50408,Student Success,Faculty,2022,,0.75
+E50409,Enrollment Management,Faculty,2022,,1.0
+E50410,Enrollment Management,Staff,2012,,1.0
+E50411,Student Success,Faculty,2019,,1.0
+E50412,Information Technology,Staff,2010,,1.0
+E50413,Finance & Support Services,Staff,2015,,1.0
+E50414,Finance & Support Services,Faculty,2013,,1.0
+E50415,University Advancement,Faculty,2018,,1.0
+E50416,University Advancement,Staff,2017,2025,1.0
+E50417,Finance & Support Services,Staff,2016,,1.0
+E50418,University Advancement,Staff,2020,,1.0
+E50419,University Advancement,Staff,2013,,1.0
+E50420,University Advancement,Faculty,2006,,1.0
+E50421,Enrollment Management,Staff,2014,,1.0
+E50422,Student Success,Staff,2008,,1.0
+E50423,Enrollment Management,Faculty,2005,,1.0
+E50424,Information Technology,Staff,2008,,1.0
+E50425,Enrollment Management,Staff,2018,,0.5
+E50426,University Advancement,Staff,2019,,1.0
+E50427,Finance & Support Services,Faculty,2024,,1.0
+E50428,Academic Affairs,Faculty,2010,,1.0
+E50429,Academic Affairs,Faculty,2013,,1.0
+E50430,Student Success,Staff,2010,,1.0
+E50431,Academic Affairs,Staff,2007,,1.0
+E50432,Finance & Support Services,Staff,2006,,1.0
+E50433,Academic Affairs,Staff,2017,,1.0
+E50434,Student Success,Staff,2018,,1.0
+E50435,University Advancement,Faculty,2013,,1.0
+E50436,Information Technology,Faculty,2010,,1.0
+E50437,Information Technology,Staff,2008,,1.0
+E50438,Finance & Support Services,Staff,2022,2025,0.75
+E50439,Enrollment Management,Faculty,2014,2024,0.75
+E50440,University Advancement,Faculty,2019,,1.0
+E50441,Finance & Support Services,Staff,2007,,1.0
+E50442,Information Technology,Staff,2022,,1.0
+E50443,Finance & Support Services,Staff,2021,,1.0
+E50444,Student Success,Staff,2005,,1.0
+E50445,Enrollment Management,Faculty,2014,,1.0
+E50446,Student Success,Faculty,2012,,1.0
+E50447,Student Success,Staff,2020,,1.0
+E50448,Academic Affairs,Staff,2022,,1.0
+E50449,Information Technology,Faculty,2007,,1.0
+E50450,University Advancement,Faculty,2005,2010,1.0
+E50451,Information Technology,Staff,2006,,1.0
+E50452,University Advancement,Staff,2009,,1.0
+E50453,University Advancement,Staff,2021,,0.5
+E50454,Student Success,Staff,2012,,1.0
+E50455,Academic Affairs,Faculty,2013,,0.75
+E50456,Student Success,Staff,2010,,1.0
+E50457,University Advancement,Staff,2020,,1.0
+E50458,Enrollment Management,Staff,2023,2024,1.0
+E50459,Academic Affairs,Faculty,2006,,0.75
+E50460,Information Technology,Staff,2011,,1.0
+E50461,Information Technology,Faculty,2009,,1.0
+E50462,University Advancement,Faculty,2011,,1.0
+E50463,University Advancement,Staff,2023,2025,1.0
+E50464,Enrollment Management,Faculty,2012,,1.0
+E50465,University Advancement,Faculty,2007,,1.0
+E50466,Finance & Support Services,Staff,2013,2019,1.0
+E50467,Finance & Support Services,Staff,2015,,1.0
+E50468,Information Technology,Staff,2010,,1.0
+E50469,Academic Affairs,Faculty,2010,,1.0
+E50470,Finance & Support Services,Staff,2011,,1.0
+E50471,Enrollment Management,Staff,2011,,1.0
+E50472,University Advancement,Faculty,2011,2022,0.75
+E50473,Enrollment Management,Staff,2005,,1.0
+E50474,Student Success,Staff,2022,,1.0
+E50475,Academic Affairs,Faculty,2018,,1.0
+E50476,Information Technology,Staff,2024,,1.0
+E50477,Enrollment Management,Staff,2005,,1.0
+E50478,Information Technology,Faculty,2005,,1.0
+E50479,Academic Affairs,Staff,2011,,0.75
+E50480,Academic Affairs,Staff,2014,,1.0
+E50481,Academic Affairs,Faculty,2015,,1.0
+E50482,Academic Affairs,Staff,2016,,0.75
+E50483,Enrollment Management,Staff,2024,2025,1.0
+E50484,Finance & Support Services,Staff,2023,2024,1.0
+E50485,University Advancement,Faculty,2022,,1.0
+E50486,Academic Affairs,Faculty,2015,,0.5
+E50487,Academic Affairs,Staff,2014,2024,1.0
+E50488,Academic Affairs,Faculty,2021,,1.0
+E50489,Student Success,Faculty,2021,,1.0
+E50490,Student Success,Staff,2022,,1.0
+E50491,University Advancement,Faculty,2011,,1.0
+E50492,University Advancement,Faculty,2022,,1.0
+E50493,Student Success,Staff,2005,,1.0
+E50494,University Advancement,Staff,2020,,0.75
+E50495,Finance & Support Services,Staff,2009,,1.0
+E50496,University Advancement,Staff,2005,,0.75
+E50497,Information Technology,Faculty,2006,,1.0
+E50498,Academic Affairs,Faculty,2006,,0.5
+E50499,Academic Affairs,Staff,2011,,1.0
+E50500,Finance & Support Services,Staff,2017,,1.0
+E50501,Student Success,Staff,2015,,0.75
+E50502,Academic Affairs,Faculty,2006,,1.0
+E50503,Information Technology,Staff,2011,,1.0
+E50504,Enrollment Management,Faculty,2011,,0.5
+E50505,Academic Affairs,Staff,2015,,1.0
+E50506,University Advancement,Staff,2012,,1.0
+E50507,Enrollment Management,Staff,2015,,1.0
+E50508,Information Technology,Staff,2012,,1.0
+E50509,University Advancement,Staff,2010,,1.0
+E50510,Academic Affairs,Staff,2009,,1.0
+E50511,Academic Affairs,Staff,2022,,1.0
+E50512,Enrollment Management,Staff,2016,,0.5
+E50513,University Advancement,Faculty,2013,,1.0
+E50514,Enrollment Management,Staff,2009,,1.0
+E50515,Student Success,Staff,2009,,1.0
+E50516,Finance & Support Services,Faculty,2018,,1.0
+E50517,Academic Affairs,Faculty,2016,,1.0
+E50518,Finance & Support Services,Staff,2010,,1.0
+E50519,University Advancement,Staff,2016,,1.0
+E50520,Finance & Support Services,Faculty,2013,,1.0
+E50521,Enrollment Management,Staff,2017,,1.0
+E50522,Finance & Support Services,Staff,2016,,1.0
+E50523,Finance & Support Services,Staff,2019,,1.0
+E50524,Enrollment Management,Staff,2021,,0.75
+E50525,Academic Affairs,Faculty,2013,,0.75
+E50526,Academic Affairs,Faculty,2022,,1.0
+E50527,Student Success,Staff,2008,2023,1.0
+E50528,Enrollment Management,Faculty,2013,,1.0
+E50529,Enrollment Management,Faculty,2023,2025,1.0
+E50530,Academic Affairs,Faculty,2021,,1.0
+E50531,University Advancement,Faculty,2017,,1.0
+E50532,Information Technology,Staff,2019,,1.0
+E50533,Academic Affairs,Faculty,2007,,1.0
+E50534,Enrollment Management,Staff,2021,,1.0
+E50535,Student Success,Staff,2009,,1.0
+E50536,Finance & Support Services,Staff,2007,,1.0
+E50537,University Advancement,Staff,2013,,1.0
+E50538,Information Technology,Faculty,2023,,0.75
+E50539,University Advancement,Faculty,2017,,1.0
+E50540,Enrollment Management,Staff,2010,2016,1.0
+E50541,University Advancement,Staff,2024,2025,1.0
+E50542,Enrollment Management,Faculty,2023,2025,1.0
+E50543,Enrollment Management,Faculty,2009,,1.0
+E50544,Enrollment Management,Staff,2018,2021,1.0
+E50545,Enrollment Management,Faculty,2019,,1.0
+E50546,University Advancement,Faculty,2019,,1.0
+E50547,Student Success,Staff,2023,,0.5
+E50548,Academic Affairs,Faculty,2013,,1.0
+E50549,University Advancement,Staff,2012,,1.0
+E50550,Student Success,Staff,2007,,1.0
+E50551,Finance & Support Services,Faculty,2019,,1.0
+E50552,Student Success,Staff,2018,,0.75
+E50553,Student Success,Staff,2008,2015,1.0
+E50554,Academic Affairs,Staff,2023,,1.0
+E50555,Information Technology,Faculty,2013,,1.0
+E50556,Student Success,Faculty,2007,,1.0
+E50557,Academic Affairs,Faculty,2010,,1.0
+E50558,Academic Affairs,Staff,2010,,1.0
+E50559,Information Technology,Staff,2012,,1.0
+E50560,Finance & Support Services,Staff,2012,,1.0
+E50561,Student Success,Faculty,2010,,1.0
+E50562,Enrollment Management,Staff,2020,,1.0
+E50563,Information Technology,Staff,2020,2022,0.5
+E50564,Information Technology,Staff,2015,,1.0
+E50565,Enrollment Management,Staff,2016,2017,1.0
+E50566,Academic Affairs,Faculty,2017,,0.5
+E50567,Enrollment Management,Faculty,2020,,1.0
+E50568,Information Technology,Staff,2006,,1.0
+E50569,University Advancement,Staff,2012,,1.0
+E50570,Enrollment Management,Staff,2006,,0.75
+E50571,Enrollment Management,Faculty,2011,,1.0
+E50572,University Advancement,Staff,2017,,1.0
+E50573,Finance & Support Services,Staff,2011,,1.0
+E50574,Information Technology,Faculty,2017,,1.0
+E50575,Enrollment Management,Staff,2009,,1.0
+E50576,Student Success,Faculty,2007,,1.0
+E50577,Student Success,Faculty,2019,,1.0
+E50578,Enrollment Management,Staff,2023,,1.0
+E50579,Enrollment Management,Staff,2022,,1.0
+E50580,Academic Affairs,Staff,2005,2025,1.0
+E50581,Information Technology,Staff,2008,,1.0
+E50582,Finance & Support Services,Staff,2016,,1.0
+E50583,Finance & Support Services,Faculty,2005,,1.0
+E50584,Finance & Support Services,Staff,2015,,1.0
+E50585,Academic Affairs,Faculty,2006,,1.0
+E50586,Information Technology,Staff,2022,,1.0
+E50587,University Advancement,Faculty,2005,,1.0
+E50588,Student Success,Faculty,2018,,1.0
+E50589,Academic Affairs,Faculty,2014,,0.5
+E50590,University Advancement,Staff,2015,,1.0
+E50591,Student Success,Faculty,2020,,1.0
+E50592,Finance & Support Services,Staff,2013,,1.0
+E50593,Finance & Support Services,Faculty,2011,,1.0
+E50594,Enrollment Management,Faculty,2012,,1.0
+E50595,Enrollment Management,Staff,2013,,1.0
+E50596,University Advancement,Staff,2010,,1.0
+E50597,Student Success,Faculty,2022,,1.0
+E50598,Student Success,Staff,2018,2019,0.5
+E50599,Finance & Support Services,Faculty,2023,,1.0
+E50600,Finance & Support Services,Faculty,2009,,1.0
+E50601,Enrollment Management,Staff,2006,,1.0
+E50602,University Advancement,Faculty,2024,,1.0
+E50603,Information Technology,Faculty,2010,,1.0
+E50604,Enrollment Management,Faculty,2014,,1.0
+E50605,University Advancement,Faculty,2024,,1.0
+E50606,Information Technology,Staff,2020,,0.5
+E50607,Academic Affairs,Faculty,2020,,1.0
+E50608,Finance & Support Services,Staff,2018,,1.0
+E50609,Student Success,Staff,2023,2025,1.0
+E50610,Enrollment Management,Faculty,2009,2020,1.0
+E50611,Academic Affairs,Staff,2021,,1.0
+E50612,Enrollment Management,Staff,2017,,1.0
+E50613,University Advancement,Faculty,2013,2022,0.75
+E50614,Finance & Support Services,Staff,2008,,1.0
+E50615,Information Technology,Staff,2015,,1.0
+E50616,Student Success,Staff,2007,,1.0
+E50617,Finance & Support Services,Staff,2019,,1.0
+E50618,Enrollment Management,Faculty,2018,,1.0
+E50619,University Advancement,Faculty,2019,,1.0
+E50620,Finance & Support Services,Faculty,2005,,1.0
+E50621,Enrollment Management,Staff,2016,,1.0
+E50622,Information Technology,Staff,2023,,1.0
+E50623,Information Technology,Faculty,2005,,1.0
+E50624,Student Success,Staff,2022,,1.0
+E50625,Enrollment Management,Faculty,2024,,1.0
+E50626,Academic Affairs,Staff,2011,,1.0
+E50627,Enrollment Management,Staff,2011,,1.0
+E50628,Enrollment Management,Staff,2024,,0.75
+E50629,Enrollment Management,Staff,2006,,1.0
+E50630,Finance & Support Services,Staff,2018,,1.0
+E50631,Finance & Support Services,Staff,2017,,1.0
+E50632,University Advancement,Staff,2020,,1.0
+E50633,Student Success,Staff,2016,,1.0
+E50634,Student Success,Faculty,2009,,1.0
+E50635,Academic Affairs,Faculty,2017,,0.75
+E50636,Finance & Support Services,Staff,2016,,1.0
+E50637,Student Success,Staff,2020,2021,1.0
+E50638,Student Success,Faculty,2008,,1.0
+E50639,University Advancement,Staff,2007,,1.0
+E50640,Enrollment Management,Staff,2008,,1.0
+E50641,Information Technology,Faculty,2023,,1.0
+E50642,Information Technology,Faculty,2022,,1.0
+E50643,Enrollment Management,Faculty,2019,2025,1.0
+E50644,Student Success,Staff,2007,,1.0
+E50645,Finance & Support Services,Staff,2009,2014,1.0
+E50646,Finance & Support Services,Faculty,2008,,0.75
+E50647,Enrollment Management,Faculty,2016,,1.0
+E50648,Enrollment Management,Faculty,2007,,1.0
+E50649,Student Success,Staff,2023,,1.0
+E50650,Information Technology,Staff,2013,,1.0
+E50651,Student Success,Faculty,2013,,1.0
+E50652,Academic Affairs,Faculty,2012,2014,0.75
+E50653,Finance & Support Services,Faculty,2018,,1.0
+E50654,Academic Affairs,Staff,2023,,1.0
+E50655,Enrollment Management,Staff,2019,,1.0
+E50656,Enrollment Management,Staff,2006,,0.5
+E50657,University Advancement,Faculty,2021,,0.5
+E50658,Student Success,Staff,2007,,1.0
+E50659,Finance & Support Services,Staff,2014,,1.0
+E50660,Enrollment Management,Staff,2005,,1.0
+E50661,Information Technology,Faculty,2017,2022,1.0
+E50662,Information Technology,Faculty,2015,2022,1.0
+E50663,University Advancement,Staff,2015,,1.0
+E50664,Enrollment Management,Faculty,2009,,1.0
+E50665,Academic Affairs,Staff,2014,,1.0
+E50666,Enrollment Management,Staff,2007,,0.75
+E50667,Academic Affairs,Faculty,2009,,1.0
+E50668,Student Success,Staff,2011,,1.0
+E50669,Finance & Support Services,Faculty,2013,,1.0
+E50670,Finance & Support Services,Staff,2009,2016,1.0
+E50671,University Advancement,Staff,2013,,1.0
+E50672,Academic Affairs,Faculty,2009,,1.0
+E50673,Information Technology,Faculty,2009,,1.0
+E50674,Information Technology,Staff,2005,,1.0
+E50675,Information Technology,Faculty,2005,2011,1.0
+E50676,University Advancement,Faculty,2011,,1.0
+E50677,Student Success,Faculty,2015,2025,1.0
+E50678,Academic Affairs,Faculty,2024,2025,1.0
+E50679,Finance & Support Services,Faculty,2016,,1.0
+E50680,Finance & Support Services,Staff,2017,,1.0
+E50681,Information Technology,Faculty,2023,,1.0
+E50682,Enrollment Management,Faculty,2010,,1.0
+E50683,Academic Affairs,Staff,2016,,1.0
+E50684,Student Success,Staff,2022,,1.0
+E50685,Information Technology,Faculty,2012,,1.0
+E50686,Student Success,Faculty,2010,2012,1.0
+E50687,Enrollment Management,Staff,2005,,1.0
+E50688,Enrollment Management,Staff,2016,,1.0
+E50689,Student Success,Staff,2006,,1.0
+E50690,Finance & Support Services,Faculty,2021,,1.0
+E50691,Information Technology,Staff,2010,,0.75
+E50692,Student Success,Staff,2020,,0.75
+E50693,Student Success,Faculty,2013,,1.0
+E50694,University Advancement,Staff,2017,,1.0
+E50695,Academic Affairs,Faculty,2008,2010,1.0
+E50696,Finance & Support Services,Faculty,2018,,1.0
+E50697,Student Success,Faculty,2022,,1.0
+E50698,Finance & Support Services,Staff,2023,,1.0
+E50699,Enrollment Management,Faculty,2005,,1.0
+E50700,Academic Affairs,Staff,2018,,1.0
+E50701,Finance & Support Services,Faculty,2016,2017,1.0
+E50702,Information Technology,Staff,2013,,1.0
+E50703,Student Success,Staff,2018,,1.0
+E50704,University Advancement,Staff,2013,2016,1.0
+E50705,Finance & Support Services,Staff,2011,,1.0
+E50706,Information Technology,Staff,2010,,1.0
+E50707,Enrollment Management,Staff,2016,,0.75
+E50708,University Advancement,Faculty,2019,,1.0
+E50709,Student Success,Faculty,2020,,1.0
+E50710,Enrollment Management,Staff,2021,,1.0
+E50711,Information Technology,Staff,2020,,0.75
+E50712,Information Technology,Staff,2009,,1.0
+E50713,Enrollment Management,Faculty,2008,,1.0
+E50714,Information Technology,Faculty,2012,,1.0
+E50715,Information Technology,Staff,2019,,1.0
+E50716,Academic Affairs,Staff,2013,,0.75
+E50717,Information Technology,Faculty,2023,,1.0
+E50718,Enrollment Management,Faculty,2009,,1.0
+E50719,University Advancement,Faculty,2006,,1.0
+E50720,Enrollment Management,Faculty,2019,,1.0
+E50721,University Advancement,Staff,2011,,1.0
+E50722,Academic Affairs,Staff,2018,2024,1.0
+E50723,University Advancement,Faculty,2022,,0.75
+E50724,Finance & Support Services,Staff,2005,,1.0
+E50725,Finance & Support Services,Staff,2009,,0.75
+E50726,Finance & Support Services,Faculty,2020,,1.0
+E50727,Finance & Support Services,Staff,2008,2017,0.75
+E50728,Student Success,Faculty,2024,,1.0
+E50729,Enrollment Management,Staff,2023,,1.0
+E50730,Finance & Support Services,Staff,2021,,1.0
+E50731,Academic Affairs,Staff,2018,,1.0
+E50732,Information Technology,Faculty,2014,,1.0
+E50733,Enrollment Management,Faculty,2012,,1.0
+E50734,Finance & Support Services,Staff,2007,,1.0
+E50735,Information Technology,Staff,2023,,1.0
+E50736,Academic Affairs,Faculty,2005,,1.0
+E50737,Enrollment Management,Faculty,2021,,1.0
+E50738,University Advancement,Faculty,2017,,1.0
+E50739,Student Success,Staff,2016,,1.0
+E50740,University Advancement,Staff,2020,,1.0
+E50741,University Advancement,Faculty,2021,,1.0
+E50742,University Advancement,Faculty,2019,,1.0
+E50743,Academic Affairs,Faculty,2016,,1.0
+E50744,Academic Affairs,Faculty,2010,,1.0
+E50745,University Advancement,Faculty,2016,,1.0
+E50746,University Advancement,Staff,2006,,1.0
+E50747,Student Success,Faculty,2010,,1.0
+E50748,Finance & Support Services,Staff,2019,,1.0
+E50749,Enrollment Management,Faculty,2017,,1.0
+E50750,Academic Affairs,Staff,2010,,1.0
+E50751,Academic Affairs,Faculty,2005,,0.75
+E50752,Academic Affairs,Staff,2010,,0.75
+E50753,Academic Affairs,Staff,2019,,1.0
+E50754,Information Technology,Faculty,2006,,1.0
+E50755,University Advancement,Faculty,2021,,1.0
+E50756,University Advancement,Staff,2020,,0.5
+E50757,Academic Affairs,Staff,2008,2020,1.0
+E50758,University Advancement,Staff,2018,,1.0
+E50759,Student Success,Faculty,2011,,1.0
+E50760,Finance & Support Services,Faculty,2007,,1.0
+E50761,Information Technology,Staff,2009,,1.0
+E50762,Enrollment Management,Staff,2019,2021,1.0
+E50763,Student Success,Faculty,2005,,1.0
+E50764,Student Success,Faculty,2007,2014,1.0
+E50765,Enrollment Management,Staff,2011,,1.0
+E50766,Enrollment Management,Staff,2020,,1.0
+E50767,Enrollment Management,Faculty,2013,,1.0
+E50768,Finance & Support Services,Staff,2023,,1.0
+E50769,Finance & Support Services,Faculty,2020,,1.0
+E50770,Enrollment Management,Faculty,2021,,1.0
+E50771,Finance & Support Services,Faculty,2021,,1.0
+E50772,Finance & Support Services,Faculty,2024,2025,1.0
+E50773,Information Technology,Staff,2016,,0.5
+E50774,University Advancement,Staff,2017,2025,1.0
+E50775,University Advancement,Staff,2009,,1.0
+E50776,Academic Affairs,Faculty,2022,2024,0.75
+E50777,Finance & Support Services,Staff,2019,,1.0
+E50778,University Advancement,Staff,2007,,1.0
+E50779,Enrollment Management,Staff,2006,,0.75
+E50780,Finance & Support Services,Staff,2017,,1.0
+E50781,Enrollment Management,Faculty,2020,,1.0
+E50782,Student Success,Faculty,2023,,1.0
+E50783,Finance & Support Services,Faculty,2011,,1.0
+E50784,University Advancement,Staff,2009,,1.0
+E50785,University Advancement,Staff,2024,,0.5
+E50786,Student Success,Staff,2022,,0.75
+E50787,Enrollment Management,Faculty,2010,,1.0
+E50788,Information Technology,Staff,2023,,0.75
+E50789,Academic Affairs,Staff,2011,,1.0
+E50790,University Advancement,Staff,2024,,1.0
+E50791,Finance & Support Services,Staff,2022,,1.0
+E50792,Academic Affairs,Staff,2017,,1.0
+E50793,Academic Affairs,Staff,2010,,1.0
+E50794,Finance & Support Services,Staff,2018,2019,1.0
+E50795,Information Technology,Faculty,2022,,1.0
+E50796,Finance & Support Services,Staff,2024,,1.0
+E50797,Academic Affairs,Staff,2005,,0.75
+E50798,Finance & Support Services,Staff,2024,2025,0.75
+E50799,Information Technology,Faculty,2024,,1.0
+E50800,Student Success,Staff,2012,,1.0
+E50801,Academic Affairs,Staff,2021,,1.0
+E50802,Finance & Support Services,Staff,2020,,1.0
+E50803,Enrollment Management,Staff,2013,,1.0
+E50804,Information Technology,Staff,2023,2024,0.5
+E50805,Student Success,Staff,2021,,1.0
+E50806,Information Technology,Staff,2008,,1.0
+E50807,University Advancement,Staff,2023,,1.0
+E50808,Academic Affairs,Faculty,2018,,1.0
+E50809,University Advancement,Faculty,2022,,1.0
+E50810,Enrollment Management,Staff,2024,,1.0
+E50811,Academic Affairs,Faculty,2008,,1.0
+E50812,Finance & Support Services,Staff,2021,2022,1.0
+E50813,Enrollment Management,Faculty,2005,2008,1.0
+E50814,University Advancement,Faculty,2011,,1.0
+E50815,Finance & Support Services,Faculty,2013,,1.0
+E50816,Student Success,Staff,2017,,1.0
+E50817,Academic Affairs,Staff,2024,,1.0
+E50818,Information Technology,Staff,2023,,1.0
+E50819,Academic Affairs,Faculty,2014,,1.0
+E50820,Enrollment Management,Faculty,2017,,1.0
+E50821,Enrollment Management,Staff,2013,,1.0
+E50822,Student Success,Staff,2005,,1.0
+E50823,Finance & Support Services,Faculty,2012,,1.0
+E50824,Academic Affairs,Faculty,2007,,1.0
+E50825,Academic Affairs,Faculty,2017,,1.0
+E50826,Enrollment Management,Faculty,2023,,0.75
+E50827,Enrollment Management,Faculty,2022,,1.0
+E50828,Enrollment Management,Staff,2011,,1.0
+E50829,Academic Affairs,Staff,2021,,1.0
+E50830,Information Technology,Staff,2005,,1.0
+E50831,Finance & Support Services,Staff,2005,,1.0
+E50832,University Advancement,Staff,2020,2023,1.0
+E50833,Academic Affairs,Faculty,2012,,1.0
+E50834,Student Success,Staff,2010,,1.0
+E50835,Information Technology,Faculty,2005,2017,1.0
+E50836,Information Technology,Faculty,2006,,1.0
+E50837,Information Technology,Faculty,2012,,1.0
+E50838,Information Technology,Staff,2020,,1.0
+E50839,Enrollment Management,Staff,2007,,0.75
+E50840,University Advancement,Staff,2022,,0.75
+E50841,Enrollment Management,Faculty,2007,,1.0
+E50842,University Advancement,Staff,2022,,1.0
+E50843,Information Technology,Faculty,2019,,1.0
+E50844,Finance & Support Services,Staff,2015,,1.0
+E50845,Enrollment Management,Staff,2010,,1.0
+E50846,Academic Affairs,Faculty,2023,,0.75
+E50847,Student Success,Faculty,2011,,1.0
+E50848,Student Success,Staff,2007,2012,1.0
+E50849,Finance & Support Services,Staff,2017,,1.0
+E50850,Student Success,Faculty,2023,,1.0
+E50851,Student Success,Faculty,2014,,1.0
+E50852,University Advancement,Faculty,2017,,1.0
+E50853,Academic Affairs,Staff,2009,,1.0
+E50854,Academic Affairs,Staff,2021,,1.0
+E50855,Finance & Support Services,Faculty,2007,2017,1.0
+E50856,Academic Affairs,Staff,2018,,1.0
+E50857,Enrollment Management,Staff,2006,,1.0
+E50858,University Advancement,Staff,2009,,1.0
+E50859,Academic Affairs,Faculty,2024,,1.0
+E50860,Student Success,Faculty,2021,2022,1.0
+E50861,Student Success,Faculty,2014,,1.0
+E50862,Enrollment Management,Faculty,2013,,1.0
+E50863,Finance & Support Services,Faculty,2015,,1.0
+E50864,Academic Affairs,Staff,2014,,1.0
+E50865,University Advancement,Faculty,2015,,1.0
+E50866,Student Success,Faculty,2015,,1.0
+E50867,University Advancement,Faculty,2019,,1.0
+E50868,University Advancement,Faculty,2014,,1.0
+E50869,Student Success,Faculty,2024,,1.0
+E50870,Enrollment Management,Faculty,2021,,1.0
+E50871,Student Success,Faculty,2009,,1.0
+E50872,Finance & Support Services,Staff,2024,,1.0
+E50873,Finance & Support Services,Staff,2005,,1.0
+E50874,Finance & Support Services,Staff,2024,,1.0
+E50875,University Advancement,Faculty,2015,,1.0
+E50876,Information Technology,Staff,2011,,1.0
+E50877,Academic Affairs,Faculty,2019,,1.0
+E50878,Enrollment Management,Staff,2011,,1.0
+E50879,Student Success,Faculty,2013,,0.75
+E50880,Information Technology,Staff,2018,,1.0
+E50881,Student Success,Faculty,2010,,1.0
+E50882,Academic Affairs,Faculty,2008,2011,1.0
+E50883,University Advancement,Staff,2015,,0.75
+E50884,Enrollment Management,Faculty,2019,,1.0
+E50885,Information Technology,Staff,2019,2022,1.0
+E50886,Finance & Support Services,Staff,2008,,1.0
+E50887,Information Technology,Faculty,2014,,0.75
+E50888,Finance & Support Services,Staff,2022,,0.75
+E50889,Enrollment Management,Staff,2024,,0.75
+E50890,University Advancement,Staff,2020,,0.5
+E50891,Finance & Support Services,Staff,2016,,1.0
+E50892,Information Technology,Staff,2009,,1.0
+E50893,Academic Affairs,Faculty,2015,,1.0
+E50894,Enrollment Management,Faculty,2019,,1.0
+E50895,Enrollment Management,Faculty,2006,2016,1.0
+E50896,Enrollment Management,Staff,2007,,1.0
+E50897,University Advancement,Staff,2015,,1.0
+E50898,Academic Affairs,Staff,2023,,1.0
+E50899,Academic Affairs,Faculty,2006,,1.0
+E50900,University Advancement,Staff,2007,,0.75
+E50901,Academic Affairs,Faculty,2006,,1.0
+E50902,Enrollment Management,Staff,2009,,1.0
+E50903,Student Success,Staff,2021,,1.0
+E50904,Finance & Support Services,Faculty,2012,,1.0
+E50905,Information Technology,Staff,2022,,1.0
+E50906,University Advancement,Staff,2006,,1.0
+E50907,University Advancement,Faculty,2014,,1.0
+E50908,Student Success,Staff,2010,,1.0
+E50909,Enrollment Management,Faculty,2010,,0.5
+E50910,Information Technology,Faculty,2009,,1.0
+E50911,Student Success,Staff,2009,,1.0
+E50912,Academic Affairs,Staff,2021,,1.0
+E50913,Information Technology,Staff,2019,,1.0
+E50914,Student Success,Staff,2014,,1.0
+E50915,Student Success,Staff,2005,2023,1.0
+E50916,Academic Affairs,Staff,2017,,1.0
+E50917,Student Success,Staff,2017,,1.0
+E50918,Enrollment Management,Staff,2011,2019,1.0
+E50919,Academic Affairs,Staff,2013,,0.75
+E50920,Academic Affairs,Faculty,2011,,1.0
+E50921,Enrollment Management,Staff,2023,,0.5
+E50922,Finance & Support Services,Staff,2022,,0.75
+E50923,Student Success,Faculty,2020,,0.75
+E50924,Enrollment Management,Staff,2010,,1.0
+E50925,Academic Affairs,Staff,2012,2022,1.0
+E50926,Student Success,Staff,2012,2024,1.0
+E50927,University Advancement,Faculty,2018,,1.0
+E50928,Enrollment Management,Faculty,2008,,1.0
+E50929,Student Success,Staff,2007,,1.0
+E50930,Academic Affairs,Staff,2006,,1.0
+E50931,University Advancement,Faculty,2006,,1.0
+E50932,University Advancement,Staff,2022,,0.5
+E50933,Academic Affairs,Faculty,2020,,1.0
+E50934,Information Technology,Staff,2011,,1.0
+E50935,Enrollment Management,Staff,2017,,1.0
+E50936,University Advancement,Staff,2024,,1.0
+E50937,Academic Affairs,Faculty,2011,,1.0
+E50938,Student Success,Faculty,2013,2019,1.0
+E50939,Finance & Support Services,Faculty,2018,,1.0
+E50940,Student Success,Faculty,2008,,1.0
+E50941,Enrollment Management,Staff,2022,,1.0
+E50942,Enrollment Management,Staff,2011,,1.0
+E50943,Enrollment Management,Staff,2009,,1.0
+E50944,Enrollment Management,Staff,2005,,0.75
+E50945,Student Success,Faculty,2014,,1.0
+E50946,Finance & Support Services,Staff,2012,,1.0
+E50947,Information Technology,Faculty,2007,,0.5
+E50948,University Advancement,Staff,2015,,1.0
+E50949,Information Technology,Staff,2010,,1.0
+E50950,Finance & Support Services,Faculty,2023,,1.0
+E50951,University Advancement,Faculty,2010,,1.0
+E50952,Information Technology,Staff,2007,,0.75
+E50953,Academic Affairs,Faculty,2016,2025,1.0
+E50954,Information Technology,Staff,2011,,1.0
+E50955,Student Success,Staff,2021,,1.0
+E50956,Finance & Support Services,Faculty,2005,,1.0
+E50957,Finance & Support Services,Staff,2006,,1.0
+E50958,Academic Affairs,Faculty,2013,,1.0
+E50959,University Advancement,Faculty,2011,,1.0
+E50960,Student Success,Staff,2024,,1.0
+E50961,Student Success,Faculty,2006,,1.0
+E50962,Enrollment Management,Faculty,2020,,1.0
+E50963,Enrollment Management,Faculty,2006,,1.0
+E50964,Student Success,Staff,2013,,1.0
+E50965,Enrollment Management,Staff,2013,2019,1.0
+E50966,Enrollment Management,Staff,2024,,0.75
+E50967,Information Technology,Staff,2010,,1.0
+E50968,University Advancement,Staff,2017,,1.0
+E50969,Finance & Support Services,Staff,2022,,1.0
+E50970,Student Success,Staff,2016,,1.0
+E50971,Information Technology,Staff,2014,,1.0
+E50972,Finance & Support Services,Staff,2009,,0.75
+E50973,Finance & Support Services,Staff,2010,,1.0
+E50974,Enrollment Management,Faculty,2018,,1.0
+E50975,Student Success,Staff,2015,,1.0
+E50976,Information Technology,Faculty,2008,,1.0
+E50977,Academic Affairs,Staff,2011,,1.0
+E50978,University Advancement,Staff,2008,,1.0
+E50979,Finance & Support Services,Faculty,2021,2024,1.0
+E50980,University Advancement,Staff,2005,,1.0
+E50981,Information Technology,Staff,2005,,1.0
+E50982,Information Technology,Staff,2017,2020,1.0
+E50983,Academic Affairs,Staff,2017,,1.0
+E50984,Academic Affairs,Staff,2019,,1.0
+E50985,Enrollment Management,Staff,2005,,1.0
+E50986,Student Success,Staff,2013,,1.0
+E50987,Enrollment Management,Staff,2013,,1.0
+E50988,Enrollment Management,Staff,2016,,0.5
+E50989,Information Technology,Faculty,2015,,1.0
+E50990,Finance & Support Services,Faculty,2022,,1.0
+E50991,Finance & Support Services,Staff,2007,,1.0
+E50992,Academic Affairs,Staff,2017,2021,1.0
+E50993,University Advancement,Staff,2020,2025,1.0
+E50994,Information Technology,Staff,2008,,1.0
+E50995,Enrollment Management,Staff,2013,,1.0
+E50996,Student Success,Staff,2016,,0.75
+E50997,Academic Affairs,Staff,2020,,1.0
+E50998,University Advancement,Staff,2012,,1.0
+E50999,Finance & Support Services,Faculty,2010,2018,1.0
+E51000,Information Technology,Staff,2015,,0.5
+E51001,University Advancement,Staff,2014,,0.75
+E51002,Student Success,Staff,2019,,0.5
+E51003,Student Success,Staff,2007,,1.0
+E51004,Student Success,Faculty,2014,,1.0
+E51005,Finance & Support Services,Faculty,2018,,1.0
+E51006,Enrollment Management,Faculty,2007,,1.0
+E51007,University Advancement,Staff,2008,,1.0
+E51008,Information Technology,Staff,2016,2021,0.5
+E51009,Information Technology,Faculty,2016,,1.0
+E51010,Enrollment Management,Staff,2014,2017,1.0
+E51011,Academic Affairs,Faculty,2018,,1.0
+E51012,Enrollment Management,Staff,2009,2022,1.0
+E51013,Enrollment Management,Faculty,2013,,0.75
+E51014,University Advancement,Staff,2018,,1.0
+E51015,University Advancement,Faculty,2021,,1.0
+E51016,Academic Affairs,Faculty,2020,,1.0
+E51017,Enrollment Management,Staff,2024,2025,1.0
+E51018,Finance & Support Services,Staff,2024,2025,1.0
+E51019,University Advancement,Faculty,2020,,1.0
+E51020,Finance & Support Services,Staff,2024,,1.0
+E51021,Student Success,Faculty,2008,,1.0
+E51022,University Advancement,Staff,2009,,1.0
+E51023,Academic Affairs,Faculty,2007,,1.0
+E51024,Enrollment Management,Faculty,2018,,1.0
+E51025,Academic Affairs,Faculty,2009,,1.0
+E51026,Information Technology,Staff,2012,,1.0
+E51027,Finance & Support Services,Staff,2012,,1.0
+E51028,Academic Affairs,Staff,2010,,1.0
+E51029,Enrollment Management,Faculty,2018,,1.0
+E51030,Information Technology,Faculty,2021,2025,1.0
+E51031,Enrollment Management,Faculty,2023,,0.5
+E51032,Information Technology,Faculty,2011,,0.75
+E51033,Enrollment Management,Faculty,2017,,1.0
+E51034,Enrollment Management,Staff,2018,,1.0
+E51035,Information Technology,Faculty,2024,,0.75
+E51036,Enrollment Management,Staff,2009,2017,1.0
+E51037,Enrollment Management,Staff,2020,2024,1.0
+E51038,Student Success,Faculty,2020,,1.0
+E51039,Finance & Support Services,Staff,2013,,1.0
+E51040,Information Technology,Staff,2019,,1.0
+E51041,Enrollment Management,Faculty,2005,,1.0
+E51042,Student Success,Faculty,2011,2014,1.0
+E51043,Academic Affairs,Staff,2022,2025,1.0
+E51044,Enrollment Management,Staff,2021,,0.75
+E51045,Academic Affairs,Staff,2019,,1.0
+E51046,Finance & Support Services,Staff,2019,2023,1.0
+E51047,Academic Affairs,Staff,2008,2023,1.0
+E51048,Information Technology,Staff,2013,,1.0
+E51049,Information Technology,Faculty,2008,,0.75
+E51050,Enrollment Management,Faculty,2019,,1.0
+E51051,Finance & Support Services,Staff,2013,,1.0
+E51052,Student Success,Staff,2016,,1.0
+E51053,Academic Affairs,Faculty,2011,,1.0
+E51054,Academic Affairs,Staff,2010,,1.0
+E51055,Information Technology,Staff,2014,,1.0
+E51056,Academic Affairs,Staff,2021,,1.0
+E51057,Information Technology,Staff,2020,2021,1.0
+E51058,Academic Affairs,Staff,2005,,1.0
+E51059,Enrollment Management,Faculty,2012,,1.0
+E51060,Student Success,Faculty,2014,,1.0
+E51061,University Advancement,Staff,2010,2023,1.0
+E51062,Finance & Support Services,Staff,2024,2025,1.0
+E51063,Enrollment Management,Staff,2007,,1.0
+E51064,Finance & Support Services,Faculty,2023,,1.0
+E51065,Information Technology,Faculty,2015,,1.0
+E51066,Academic Affairs,Staff,2010,,1.0
+E51067,University Advancement,Staff,2010,,0.5
+E51068,University Advancement,Staff,2011,,1.0
+E51069,Enrollment Management,Faculty,2007,,1.0
+E51070,Finance & Support Services,Staff,2008,,1.0
+E51071,Academic Affairs,Staff,2010,,1.0
+E51072,Finance & Support Services,Faculty,2024,,1.0
+E51073,Enrollment Management,Staff,2008,,1.0
+E51074,Enrollment Management,Staff,2008,,1.0
+E51075,Academic Affairs,Faculty,2018,,1.0
+E51076,Student Success,Staff,2005,,1.0
+E51077,Enrollment Management,Staff,2014,,1.0
+E51078,Information Technology,Staff,2012,,1.0
+E51079,University Advancement,Faculty,2009,,1.0
+E51080,Student Success,Staff,2022,,1.0
+E51081,Enrollment Management,Staff,2024,,1.0
+E51082,Academic Affairs,Staff,2013,2017,1.0
+E51083,Enrollment Management,Faculty,2021,,1.0
+E51084,University Advancement,Faculty,2009,,1.0
+E51085,University Advancement,Staff,2015,,1.0
+E51086,University Advancement,Faculty,2009,,1.0
+E51087,Academic Affairs,Staff,2020,,1.0
+E51088,Student Success,Faculty,2006,,1.0
+E51089,University Advancement,Staff,2021,,0.75
+E51090,Academic Affairs,Faculty,2010,,1.0
+E51091,Finance & Support Services,Staff,2009,,1.0
+E51092,University Advancement,Faculty,2019,,1.0
+E51093,Enrollment Management,Staff,2020,2024,1.0
+E51094,Student Success,Faculty,2012,,1.0
+E51095,University Advancement,Faculty,2016,,1.0
+E51096,Information Technology,Faculty,2016,,1.0
+E51097,Information Technology,Staff,2006,2014,1.0
+E51098,Information Technology,Staff,2006,2014,1.0
+E51099,Academic Affairs,Faculty,2006,,1.0
+E51100,University Advancement,Staff,2006,,1.0
+E51101,Enrollment Management,Staff,2020,,0.75
+E51102,Student Success,Faculty,2009,,1.0
+E51103,Information Technology,Faculty,2011,2021,1.0
+E51104,Information Technology,Faculty,2024,,1.0
+E51105,Student Success,Faculty,2022,,1.0
+E51106,Finance & Support Services,Faculty,2011,,1.0
+E51107,Enrollment Management,Staff,2018,2019,1.0
+E51108,Information Technology,Faculty,2017,,1.0
+E51109,Academic Affairs,Faculty,2023,2025,1.0
+E51110,Finance & Support Services,Staff,2017,,0.75
+E51111,University Advancement,Faculty,2015,2021,0.5
+E51112,Student Success,Staff,2022,,1.0
+E51113,Academic Affairs,Staff,2024,,1.0
+E51114,Information Technology,Staff,2008,,1.0
+E51115,Enrollment Management,Faculty,2005,2013,1.0
+E51116,Information Technology,Staff,2008,,1.0
+E51117,Academic Affairs,Staff,2018,,1.0
+E51118,Information Technology,Staff,2015,,1.0
+E51119,Student Success,Faculty,2012,2018,1.0
+E51120,Enrollment Management,Faculty,2023,2025,1.0
+E51121,Student Success,Staff,2014,,0.75
+E51122,Academic Affairs,Staff,2018,,0.75
+E51123,University Advancement,Staff,2015,,1.0
+E51124,Student Success,Staff,2021,2023,0.5
+E51125,Academic Affairs,Faculty,2017,,1.0
+E51126,University Advancement,Staff,2010,,0.5
+E51127,Finance & Support Services,Staff,2008,,1.0
+E51128,Finance & Support Services,Faculty,2018,2024,1.0
+E51129,University Advancement,Staff,2014,,1.0
+E51130,Student Success,Faculty,2010,,0.75
+E51131,Enrollment Management,Staff,2019,,1.0
+E51132,Student Success,Staff,2008,,1.0
+E51133,Academic Affairs,Staff,2008,,1.0
+E51134,University Advancement,Staff,2010,,1.0
+E51135,Finance & Support Services,Staff,2006,,1.0
+E51136,Academic Affairs,Staff,2023,2024,1.0
+E51137,Enrollment Management,Staff,2021,,1.0
+E51138,University Advancement,Faculty,2015,,1.0
+E51139,Enrollment Management,Staff,2011,,1.0
+E51140,Student Success,Staff,2024,,0.5
+E51141,Academic Affairs,Faculty,2009,2025,1.0
+E51142,Academic Affairs,Staff,2021,,1.0
+E51143,Student Success,Faculty,2010,,1.0
+E51144,Information Technology,Faculty,2007,2016,1.0
+E51145,Student Success,Faculty,2023,2025,1.0
+E51146,Information Technology,Staff,2010,,1.0
+E51147,Finance & Support Services,Staff,2017,,1.0
+E51148,Enrollment Management,Faculty,2016,,1.0
+E51149,Enrollment Management,Staff,2023,2024,1.0
+E51150,University Advancement,Staff,2013,,1.0
+E51151,Student Success,Staff,2020,,1.0
+E51152,Student Success,Staff,2008,,1.0
+E51153,Enrollment Management,Staff,2022,,1.0
+E51154,Enrollment Management,Staff,2013,,1.0
+E51155,Academic Affairs,Staff,2006,,1.0
+E51156,University Advancement,Faculty,2005,,1.0
+E51157,Finance & Support Services,Staff,2007,2018,1.0
+E51158,Academic Affairs,Faculty,2013,,1.0
+E51159,Enrollment Management,Staff,2023,,1.0
+E51160,Information Technology,Faculty,2014,2020,0.75
+E51161,Academic Affairs,Staff,2019,2024,0.75
+E51162,Student Success,Faculty,2013,2021,1.0
+E51163,Information Technology,Staff,2020,,1.0
+E51164,Finance & Support Services,Faculty,2007,,1.0
+E51165,Student Success,Staff,2015,,1.0
+E51166,University Advancement,Faculty,2014,,0.75
+E51167,University Advancement,Faculty,2010,,1.0
+E51168,Information Technology,Faculty,2015,,1.0
+E51169,University Advancement,Staff,2013,2019,1.0
+E51170,Finance & Support Services,Staff,2023,,1.0
+E51171,Academic Affairs,Staff,2024,,1.0
+E51172,Student Success,Staff,2017,2023,1.0
+E51173,Information Technology,Faculty,2021,,1.0
+E51174,Finance & Support Services,Staff,2020,,0.5
+E51175,Information Technology,Staff,2012,,1.0
+E51176,Finance & Support Services,Staff,2016,,0.75
+E51177,Student Success,Staff,2015,2025,0.75
+E51178,University Advancement,Faculty,2008,2019,1.0
+E51179,Academic Affairs,Staff,2017,,1.0
+E51180,Enrollment Management,Faculty,2017,,0.5
+E51181,University Advancement,Staff,2015,,1.0
+E51182,Enrollment Management,Staff,2006,,1.0
+E51183,Finance & Support Services,Faculty,2012,,1.0
+E51184,Student Success,Staff,2011,,1.0
+E51185,Enrollment Management,Faculty,2016,,1.0
+E51186,Academic Affairs,Staff,2018,,1.0
+E51187,Student Success,Faculty,2016,,0.75
+E51188,Enrollment Management,Staff,2019,,1.0
+E51189,Academic Affairs,Staff,2013,,1.0
+E51190,Enrollment Management,Staff,2006,,1.0
+E51191,Information Technology,Staff,2007,,1.0
+E51192,Finance & Support Services,Staff,2016,,1.0
+E51193,Information Technology,Staff,2018,,1.0
+E51194,Information Technology,Faculty,2014,,1.0
+E51195,Enrollment Management,Staff,2021,,1.0
+E51196,Student Success,Faculty,2009,2015,1.0
+E51197,Academic Affairs,Faculty,2008,,1.0
+E51198,Information Technology,Staff,2009,,1.0
+E51199,Finance & Support Services,Staff,2017,2022,1.0
+E51200,Enrollment Management,Staff,2020,,0.75
+E51201,Enrollment Management,Staff,2012,2021,1.0
+E51202,Academic Affairs,Staff,2017,,1.0
+E51203,Information Technology,Faculty,2014,,1.0
+E51204,Information Technology,Faculty,2023,2025,1.0
+E51205,Information Technology,Faculty,2017,,1.0
+E51206,Finance & Support Services,Staff,2024,,0.75
+E51207,Student Success,Staff,2009,,1.0
+E51208,University Advancement,Faculty,2019,,1.0
+E51209,Academic Affairs,Staff,2011,2022,1.0
+E51210,Finance & Support Services,Faculty,2010,,1.0
+E51211,University Advancement,Faculty,2016,,1.0
+E51212,Finance & Support Services,Faculty,2021,,1.0
+E51213,Information Technology,Staff,2019,,1.0
+E51214,University Advancement,Faculty,2020,,1.0
+E51215,Academic Affairs,Staff,2010,,1.0
+E51216,University Advancement,Faculty,2014,,1.0
+E51217,Information Technology,Staff,2013,,1.0
+E51218,Student Success,Staff,2021,,1.0
+E51219,Information Technology,Staff,2009,,1.0
+E51220,University Advancement,Staff,2007,,0.75
+E51221,Finance & Support Services,Faculty,2011,,1.0
+E51222,Student Success,Faculty,2020,,1.0
+E51223,Finance & Support Services,Faculty,2012,,1.0
+E51224,Information Technology,Faculty,2022,,1.0
+E51225,University Advancement,Staff,2014,,1.0
+E51226,Finance & Support Services,Faculty,2012,,1.0
+E51227,Enrollment Management,Staff,2005,,1.0
+E51228,Academic Affairs,Staff,2019,,1.0
+E51229,Information Technology,Staff,2012,,1.0
+E51230,Information Technology,Faculty,2021,,1.0
+E51231,Academic Affairs,Staff,2020,,1.0
+E51232,Academic Affairs,Staff,2024,,1.0
+E51233,University Advancement,Faculty,2011,,1.0
+E51234,Finance & Support Services,Staff,2019,,1.0
+E51235,University Advancement,Faculty,2021,,1.0
+E51236,University Advancement,Staff,2011,,1.0
+E51237,University Advancement,Faculty,2011,,1.0
+E51238,Enrollment Management,Staff,2019,,1.0
+E51239,Academic Affairs,Faculty,2019,,1.0
+E51240,Academic Affairs,Staff,2010,,1.0
+E51241,Finance & Support Services,Staff,2021,,1.0
+E51242,Academic Affairs,Faculty,2023,2024,1.0
+E51243,Student Success,Staff,2020,,0.5
+E51244,Finance & Support Services,Staff,2024,,1.0
+E51245,Information Technology,Staff,2024,,0.75
+E51246,Student Success,Staff,2024,,1.0
+E51247,Student Success,Staff,2019,2025,1.0
+E51248,University Advancement,Staff,2008,,1.0
+E51249,University Advancement,Staff,2022,2024,1.0
+E51250,Finance & Support Services,Faculty,2018,,0.5
+E51251,Enrollment Management,Faculty,2008,,1.0
+E51252,Student Success,Faculty,2023,,1.0
+E51253,Student Success,Faculty,2024,,1.0
+E51254,Enrollment Management,Faculty,2019,,1.0
+E51255,Finance & Support Services,Staff,2022,,1.0
+E51256,Enrollment Management,Staff,2024,2025,1.0
+E51257,University Advancement,Faculty,2007,,1.0
+E51258,University Advancement,Faculty,2016,2020,1.0
+E51259,Finance & Support Services,Staff,2014,,1.0
+E51260,Student Success,Faculty,2008,,1.0
+E51261,Student Success,Staff,2018,2020,1.0
+E51262,Student Success,Staff,2022,,0.75
+E51263,Finance & Support Services,Faculty,2018,,0.75
+E51264,Information Technology,Faculty,2022,,1.0
+E51265,Information Technology,Staff,2006,,1.0
+E51266,Information Technology,Staff,2009,,1.0
+E51267,Enrollment Management,Staff,2016,,1.0
+E51268,University Advancement,Faculty,2012,,1.0
+E51269,University Advancement,Faculty,2013,,1.0
+E51270,Academic Affairs,Staff,2012,2014,1.0
+E51271,Academic Affairs,Staff,2005,,1.0
+E51272,Student Success,Staff,2018,,1.0
+E51273,Student Success,Faculty,2013,,0.75
+E51274,Student Success,Faculty,2020,,1.0
+E51275,Enrollment Management,Faculty,2020,,1.0
+E51276,Information Technology,Faculty,2023,,1.0
+E51277,Academic Affairs,Staff,2021,,1.0
+E51278,Student Success,Faculty,2013,,1.0
+E51279,Information Technology,Staff,2024,,1.0
+E51280,Student Success,Staff,2010,,1.0
+E51281,Information Technology,Faculty,2011,,1.0
+E51282,Academic Affairs,Faculty,2022,,1.0
+E51283,Academic Affairs,Staff,2005,,1.0
+E51284,Academic Affairs,Staff,2022,,1.0
+E51285,University Advancement,Faculty,2018,,1.0
+E51286,Academic Affairs,Faculty,2011,,0.5
+E51287,Enrollment Management,Staff,2017,,0.75
+E51288,University Advancement,Staff,2021,,1.0
+E51289,University Advancement,Staff,2007,,1.0
+E51290,Academic Affairs,Staff,2006,,1.0
+E51291,Student Success,Staff,2018,,1.0
+E51292,Information Technology,Staff,2006,,0.75
+E51293,Student Success,Staff,2016,,1.0
+E51294,Student Success,Staff,2021,,0.75
+E51295,Information Technology,Staff,2013,2021,1.0
+E51296,Enrollment Management,Staff,2014,,1.0
+E51297,Academic Affairs,Faculty,2011,,1.0
+E51298,Enrollment Management,Faculty,2008,,1.0
+E51299,Enrollment Management,Faculty,2017,,1.0
+E51300,Finance & Support Services,Faculty,2012,,0.75
+E51301,Academic Affairs,Staff,2011,,1.0
+E51302,University Advancement,Faculty,2024,,1.0
+E51303,University Advancement,Staff,2007,,1.0
+E51304,Academic Affairs,Staff,2020,,1.0
+E51305,Student Success,Staff,2021,,0.5
+E51306,Finance & Support Services,Faculty,2014,,1.0
+E51307,Finance & Support Services,Staff,2006,,1.0
+E51308,Information Technology,Staff,2022,,1.0
+E51309,Student Success,Faculty,2023,,1.0
+E51310,Information Technology,Faculty,2017,2019,1.0
+E51311,Finance & Support Services,Faculty,2010,,1.0
+E51312,Finance & Support Services,Faculty,2011,,0.75
+E51313,Academic Affairs,Faculty,2019,,1.0
+E51314,Student Success,Staff,2015,2020,1.0
+E51315,Student Success,Faculty,2017,,1.0
+E51316,Information Technology,Faculty,2023,,1.0
+E51317,Academic Affairs,Faculty,2006,,0.75
+E51318,Information Technology,Staff,2010,,1.0
+E51319,Enrollment Management,Faculty,2012,,0.75
+E51320,Information Technology,Staff,2023,,1.0
+E51321,Finance & Support Services,Faculty,2017,,1.0
+E51322,Enrollment Management,Staff,2020,,1.0
+E51323,University Advancement,Staff,2021,,1.0
+E51324,University Advancement,Staff,2020,,1.0
+E51325,University Advancement,Staff,2008,,1.0
+E51326,Student Success,Faculty,2011,,0.75
+E51327,Information Technology,Staff,2023,,1.0
+E51328,Finance & Support Services,Staff,2015,,1.0
+E51329,Finance & Support Services,Staff,2012,,0.75
+E51330,Academic Affairs,Faculty,2005,,1.0
+E51331,Academic Affairs,Faculty,2020,,1.0
+E51332,Enrollment Management,Faculty,2008,,1.0
+E51333,University Advancement,Staff,2007,,1.0
+E51334,Finance & Support Services,Faculty,2006,,1.0
+E51335,Student Success,Faculty,2012,2017,1.0
+E51336,Information Technology,Staff,2016,2018,0.5
+E51337,Enrollment Management,Faculty,2021,,1.0
+E51338,Enrollment Management,Staff,2010,,0.75
+E51339,Finance & Support Services,Faculty,2015,,1.0
+E51340,Information Technology,Faculty,2011,,1.0
+E51341,Finance & Support Services,Staff,2020,2023,1.0
+E51342,Academic Affairs,Staff,2019,,1.0
+E51343,Student Success,Faculty,2005,,1.0
+E51344,Enrollment Management,Staff,2007,,1.0
+E51345,Enrollment Management,Staff,2007,,0.75
+E51346,Academic Affairs,Faculty,2005,,1.0
+E51347,Information Technology,Faculty,2007,,1.0
+E51348,Academic Affairs,Staff,2017,2019,1.0
+E51349,Enrollment Management,Faculty,2019,,1.0
+E51350,Student Success,Faculty,2022,,1.0
+E51351,Enrollment Management,Staff,2022,,0.75
+E51352,Academic Affairs,Staff,2019,2025,1.0
+E51353,University Advancement,Staff,2018,2024,1.0
+E51354,Student Success,Staff,2013,,1.0
+E51355,Enrollment Management,Staff,2010,,1.0
+E51356,Enrollment Management,Staff,2016,2020,1.0
+E51357,Finance & Support Services,Staff,2013,2015,1.0
+E51358,Finance & Support Services,Faculty,2021,,1.0
+E51359,Enrollment Management,Staff,2009,,1.0
+E51360,University Advancement,Staff,2010,,1.0
+E51361,Finance & Support Services,Faculty,2020,,1.0
+E51362,Academic Affairs,Faculty,2012,,1.0
+E51363,Academic Affairs,Staff,2014,,1.0
+E51364,Academic Affairs,Faculty,2019,,1.0
+E51365,Information Technology,Staff,2024,,1.0
+E51366,University Advancement,Faculty,2024,,1.0
+E51367,Academic Affairs,Staff,2013,,0.75
+E51368,Enrollment Management,Staff,2019,2023,1.0
+E51369,Academic Affairs,Staff,2012,,0.75
+E51370,University Advancement,Staff,2020,,1.0
+E51371,Student Success,Faculty,2024,,1.0
+E51372,Student Success,Faculty,2007,,1.0
+E51373,Information Technology,Staff,2019,,0.75
+E51374,Information Technology,Staff,2015,2021,0.75
+E51375,Information Technology,Staff,2009,,1.0
+E51376,Finance & Support Services,Faculty,2014,,1.0
+E51377,Academic Affairs,Staff,2016,,0.5
+E51378,University Advancement,Faculty,2012,,1.0
+E51379,Academic Affairs,Staff,2008,,1.0
+E51380,Student Success,Faculty,2024,2025,1.0
+E51381,Academic Affairs,Faculty,2012,,1.0
+E51382,Finance & Support Services,Faculty,2008,2015,0.5
+E51383,Academic Affairs,Faculty,2011,2021,1.0
+E51384,Academic Affairs,Staff,2023,,1.0
+E51385,Academic Affairs,Faculty,2006,,1.0
+E51386,Information Technology,Faculty,2011,,1.0
+E51387,Academic Affairs,Faculty,2008,,1.0
+E51388,Student Success,Staff,2018,,1.0
+E51389,Finance & Support Services,Staff,2017,,1.0
+E51390,University Advancement,Staff,2018,,0.75
+E51391,Student Success,Faculty,2018,,0.5
+E51392,Finance & Support Services,Staff,2007,,0.75
+E51393,Information Technology,Faculty,2017,2019,0.75
+E51394,Academic Affairs,Staff,2020,,1.0
+E51395,Enrollment Management,Staff,2008,,1.0
+E51396,Student Success,Staff,2011,,1.0
+E51397,Student Success,Staff,2019,,1.0
+E51398,University Advancement,Staff,2013,2021,1.0
+E51399,Information Technology,Faculty,2008,,0.75

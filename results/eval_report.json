@@ -1,0 +1,178 @@
+{
+  "overall_pass_rate": 1.0,
+  "suite_pass_rates": {
+    "analyst": 1.0,
+    "reporting": 1.0,
+    "validator": 1.0
+  },
+  "checks": [
+    {
+      "suite": "validator",
+      "name": "sis_students:duplicate_primary_key",
+      "passed": true,
+      "detail": "detected 30 rows (expected 25-35)"
+    },
+    {
+      "suite": "validator",
+      "name": "sis_students:null_required_field:high_school_gpa",
+      "passed": true,
+      "detail": "detected 90 rows (expected 80-100)"
+    },
+    {
+      "suite": "validator",
+      "name": "registrar_enrollment:out_of_range:term_gpa_fall1",
+      "passed": true,
+      "detail": "detected 15 rows (expected 10-20)"
+    },
+    {
+      "suite": "validator",
+      "name": "registrar_enrollment:negative_value:credit_hours_earned_fall1",
+      "passed": true,
+      "detail": "detected 7 rows (expected 3-10)"
+    },
+    {
+      "suite": "validator",
+      "name": "financial_aid:orphaned_foreign_key:student_id",
+      "passed": true,
+      "detail": "detected 12 rows (expected 8-16)"
+    },
+    {
+      "suite": "validator",
+      "name": "financial_aid:negative_value:unmet_need_amount",
+      "passed": true,
+      "detail": "detected 6 rows (expected 3-9)"
+    },
+    {
+      "suite": "validator",
+      "name": "outcomes:missing_coverage:student_id",
+      "passed": true,
+      "detail": "detected 20 rows (expected 15-25)"
+    },
+    {
+      "suite": "analyst",
+      "name": "beats_naive_baseline_brier",
+      "passed": true,
+      "detail": "model=0.1346 vs naive=0.1596"
+    },
+    {
+      "suite": "analyst",
+      "name": "train_test_auc_gap_reasonable",
+      "passed": true,
+      "detail": "train=0.742 test=0.758 gap=-0.016"
+    },
+    {
+      "suite": "analyst",
+      "name": "auc_above_random",
+      "passed": true,
+      "detail": "test AUC=0.758 (threshold 0.65)"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:high_school_gpa",
+      "passed": true,
+      "detail": "coef=0.992 (expected sign +), p=0.000"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:credit_hours_attempted_fall1",
+      "passed": true,
+      "detail": "coef=0.072 (expected sign +), p=0.000"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:term_gpa_fall1",
+      "passed": true,
+      "detail": "coef=1.161 (expected sign +), p=0.000"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:first_gen_flag",
+      "passed": true,
+      "detail": "coef=-0.362 (expected sign -), p=0.000"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:housing_on_campus",
+      "passed": true,
+      "detail": "coef=0.244 (expected sign +), p=0.003"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:pell_eligible",
+      "passed": true,
+      "detail": "coef=-0.261 (expected sign -), p=0.031"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:unmet_need_amount_k",
+      "passed": true,
+      "detail": "coef=-0.072 (expected sign -), p=0.007"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:advising_contacts_year1",
+      "passed": true,
+      "detail": "coef=0.088 (expected sign +), p=0.002"
+    },
+    {
+      "suite": "analyst",
+      "name": "correct_effect_direction:employed_hours_per_week",
+      "passed": true,
+      "detail": "coef=-0.012 (expected sign -), p=0.020"
+    },
+    {
+      "suite": "reporting",
+      "name": "has_section:Overview",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "suite": "reporting",
+      "name": "has_section:Key Findings",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "suite": "reporting",
+      "name": "has_section:Data Quality Notes",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "suite": "reporting",
+      "name": "has_section:Recommendations",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "suite": "reporting",
+      "name": "has_section:Compliance Note",
+      "passed": true,
+      "detail": "present"
+    },
+    {
+      "suite": "reporting",
+      "name": "mentions_ferpa_compliance",
+      "passed": true,
+      "detail": "FERPA cited"
+    },
+    {
+      "suite": "reporting",
+      "name": "cites_concrete_auc_metric",
+      "passed": true,
+      "detail": "looked for '0.758'"
+    },
+    {
+      "suite": "reporting",
+      "name": "executive_readable_length",
+      "passed": true,
+      "detail": "464 words (target 250-1200)"
+    },
+    {
+      "suite": "reporting",
+      "name": "no_generation_errors",
+      "passed": true,
+      "detail": "clean"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+sis_students: nulled high_school_gpa on 90 rows
+sis_students: duplicated 30 rows
+registrar_enrollment: term_gpa_fall1 out of [0,4] range on 15 rows
+registrar_enrollment: negative credit_hours_earned_fall1 on 8 rows
+financial_aid: 12 orphaned student_id rows with no SIS match
+outcomes: 20 enrolled students missing outcome records entirely
+financial_aid: negative unmet_need_amount on 6 rows

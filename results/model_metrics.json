@@ -1,0 +1,30 @@
+{
+  "auc_test": 0.7578551652315273,
+  "auc_train": 0.7416534807271924,
+  "accuracy_test": 0.8181208053691276,
+  "brier_score": 0.13462725876786777,
+  "n_train": 4468,
+  "n_test": 1490,
+  "base_rate": 0.8006042296072508,
+  "confusion_matrix": [
+    [
+      52,
+      245
+    ],
+    [
+      26,
+      1167
+    ]
+  ],
+  "top_predictors": [
+    "term_gpa_fall1 (OR=3.19, p=0.000)",
+    "high_school_gpa (OR=2.70, p=0.000)",
+    "first_gen_flag (OR=0.70, p=0.000)",
+    "credit_hours_attempted_fall1 (OR=1.08, p=0.000)",
+    "advising_contacts_year1 (OR=1.09, p=0.002)",
+    "housing_on_campus (OR=1.28, p=0.003)",
+    "unmet_need_amount_k (OR=0.93, p=0.007)",
+    "employed_hours_per_week (OR=0.99, p=0.020)",
+    "pell_eligible (OR=0.77, p=0.031)"
+  ]
+}
